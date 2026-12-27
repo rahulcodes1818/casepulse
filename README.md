@@ -1,80 +1,77 @@
 # CasePulse — India Court Case Delay Analytics
 
-**Live link:** https://rahulkumar-devhub.github.io/casepulse/
+**Live site:** https://rahulkumar-devhub.github.io/casepulse/
+**Backend API:** https://casepulse-api.onrender.com/api/health *(Render free service from `render.yaml`; frontend shows a clearly labelled fallback with the same verified dataset while the backend wakes or if unreachable)*
 
-![CasePulse dashboard](screenshot-desktop.png)
-![CasePulse phone view](screenshot-phone.png)
+![CasePulse hero](screenshot-hero.png)
+![Top 10 States by Crime](screenshot-top10.png)
+![Phone view](screenshot-phone.png)
 
 ## Problem
-Lakhs of cases are registered in India every year, but how many reach
-chargesheet, how many trials complete, how many end in conviction, and how
-big is the pending backlog? CasePulse lets a user select
-**Year → State → Case Type** (for example 2016 → Bihar → Murder) and see the
-full case journey, state ranking, year trend, and a two-state comparison —
-with a simple insight panel and the official source for every selection.
+Pick **Year → State → Case Type** (e.g. 2024 → Bihar → All IPC) and see
+registered, chargesheeted, convicted and pending cases, insights, year
+trend, two-state comparison, NJDG court backlog, and a dedicated
+**Top 10 States by Crime** section with its own crime/year/metric filters —
+all from original government data, no dummy numbers.
 
-## Tools (project stack)
-- **Excel** — cleaned NCRB tables, filters, pivot-style summary, rate calculator
-  (`casepulse_data.xlsx`)
-- **SQL** — filters, chargesheet/conviction rates, `RANK`/`DENSE_RANK`,
-  `LAG` growth, backlog ratio, persons funnel (`casepulse_queries.sql`, 18 queries)
-- **Tableau** — India map, ranking, trend, story dashboard
-  (data: `casepulse_tableau.csv`, steps: `TABLEAU_GUIDE.md`)
+## Stack (honest)
+- **Analytics:** Excel (workbook, pivot summary, rate calculator), SQL
+  (22 queries incl. Top-10 per crime with `RANK` + `PARTITION BY`),
+  Tableau (CSV + `TABLEAU_GUIDE.md`)
+- **App:** JavaScript frontend; **Node.js + Express backend** (`backend/`,
+  `/api/health`, `/api/filters`, `/api/cases`, `/api/dataset`,
+  `/api/ranking`, `/api/trend`, `/api/compare`, `/api/njdg`);
+  **MongoDB Atlas** seeded by `backend/seed.js` (`MONGO_URI` only in Render
+  Environment, never in repo); Render (`render.yaml`) + GitHub Pages
+- Animation actually used: hand-written Canvas pulse dots, CSS
+  transitions/keyframes, IntersectionObserver scroll reveal,
+  requestAnimationFrame counters. No animation library, no Python.
 
-## Features
-- Filters: Year (2014–2022), State/UT, Case Type (All IPC, Murder, Rape,
-  Theft, Robbery, Dacoity, Kidnapping, Cyber Crime), Compare-with state
-- KPI cards: Registered, Chargesheeted (+ rate), Convicted (+ rate of trials
-  completed), Pending Trial
-- Case journey bars + persons funnel (arrested → chargesheeted → convicted)
-- Top-10 state ranking, year trend chart, two-state comparison table
-- Insight panel in simple English; source URL shown for every selection
-- Honest missing-data state: unverified combinations show
-  "Official table import pending" instead of an invented number
-- Phone responsive, animation without hover
+## Dataset before / after
+| | Before | After |
+|---|---|---|
+| Rows | 2,238 | **5,436** |
+| Years | 2014–2022 | **2014–2024** (latest published NCRB) |
+| Crime heads | 8 | **17** (+ Attempt to Murder, Burglary, Cheating, Hurt, Cruelty 498A, Dowry Death, POCSO, SC/ST PoA ×2) |
+| Chargesheeted fill | 39.9% | 42.1% overall; **All IPC & Cyber 100% every year** |
+| PendingTrial fill | 14.3% | 29.6% overall; **All IPC & Cyber 100%** |
+| NJDG | — | 36 states/UTs, civil/criminal + age bands, 2026-12-27 |
 
-## Dataset
-- **2,238 verified rows**, 2014–2022, 38 states/UTs (plus clearly labelled
-  All India rows for Theft/Robbery/Dacoity 2014–2016), 8 crime heads
-- Fields: Year, State, CrimeHead, Registered, Chargesheeted, TrialCompleted,
-  ConvictedCases, PendingTrial, PersonsArrested, PersonsChargesheeted,
-  PersonsConvicted, SourceURL
-- Registered is present for 100% of rows; Chargesheeted 39.9%,
-  TrialCompleted 28.6%, ConvictedCases 38.3%, PendingTrial 14.3%,
-  PersonsArrested/Convicted 43.0% — the rest is blank because the verified
-  source table did not publish it. **Blank is never zero and never estimated.**
-- State rows were validated against printed All-India totals in the sources.
+Overall fill is diluted by heads where NCRB publishes only Registered
+state-wise (Theft, Robbery, Dacoity, Attempt to Murder, Burglary, Cheating,
+Hurt) — documented in `data_parts/*_notes.md`, never estimated. UI never
+shows empty KPI cards: missing disposal is replaced by verified derived
+metrics (India rank, share of India, year-on-year, NJDG backlog).
 
-## Data sources
-NCRB *Crime in India* tables through official Parliament (Sansad) annexures
-and NCRB table PDFs. Every dataset row carries its own SourceURL; the Excel
-README sheet lists all 22 source documents. Key examples:
-- All IPC 2014–2016 state-wise: https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
-- Murder 2015–2016: https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
-- NJDG pendency reference: https://njdg.ecourts.gov.in
+Bihar Murder 2022: Registered **2,930** verified; chargesheeted/convicted/
+pending are not published state-wise by NCRB (documented search in
+`data_parts/disposal_fill_notes.md`), so dashboard shows Rank #2/36, 10.3%
+share, +4.7% YoY. Bihar All IPC 2022 fully filled: 211,079 / 177,255 /
+22,799 / 13,481 / 1,582,705.
 
-## How to run
-Open `index.html` in any browser (data loads from `data.js`, no server
-needed), or use the live link above. Excel file opens in MS Excel.
-Tableau: follow `TABLEAU_GUIDE.md` step by step in Tableau Public.
+## Top 10 example — Murder 2024
+1. Uttar Pradesh 3,218 (11.9%) · 2. Bihar 2,787 (10.3%) · 3. Maharashtra 2,168.
+Clicking a Top-10 state loads it in the main dashboard.
+
+## Sources
+NCRB *Crime in India* 2014–2024 official tables, Parliament annexures
+reproducing NCRB data, NJDG live snapshot 2026-12-27 (India 53,529,660
+pending; Bihar 3,829,606). Every row has `SourceURL`; state sums validated
+against printed All-India totals. 2024 = IPC+BNS combined.
+
+## Files
+`index.html`+`data.js` dashboard · `backend/` Express API + seed + tests ·
+`render.yaml` · `casepulse_data.xlsx` (5 sheets) ·
+`casepulse_tableau.csv` + `TABLEAU_GUIDE.md` · `casepulse_queries.sql` ·
+`data_parts/` sourced slices + validation notes
+
+## Backend deploy
+Render → New → Blueprint → this repo; set `MONGO_URI` in Environment;
+seed once with `MONGO_URI="..." npm run seed` in `backend/`. Without
+`MONGO_URI`, API serves bundled verified CSV and health labels
+`dataSource:"bundled-csv"`; with Atlas it reports `"mongodb-atlas"`.
 
 ## Honest limits
-- Theft/Robbery/Dacoity: state-wise disposal (chargesheet/conviction/pending)
-  is not published in accessible official tables, so those heads carry
-  Registered only (state-wise 2017–2022; 2014–2016 All India + Maharashtra).
-  Theft Bihar 2016 specifically could not be verified and is left blank.
-- Kidnapping 2015: no official state-wise general table found; omitted.
-- PendingTrial is published only for some heads/years (mainly All IPC
-  2014–2016 and Murder/Rape 2017–2019).
-- West Bengal 2019 reuses 2018 figures in NCRB tables, as published.
-- Chargesheeted can exceed Registered in a year because older cases also
-  move that year. Conviction rate uses trials completed as denominator.
-
-## Interview explanation points
-- "I cleaned NCRB government tables in Excel, wrote 18 SQL queries for
-  rates, ranking and trend, and designed the Tableau map/story."
-- "Every number traces to a source URL. Blank means not published — I never
-  replaced blank with zero or guessed a value."
-- "Example finding: Bihar 2016 All IPC — 1,64,163 registered, 79.2%
-  chargesheet rate, 13.9% conviction rate of trials completed, and pending
-  trial backlog of 8,86,037, which is 5.4× one year of new cases."
+State×crime disposal published only for some heads; Tableau dashboard is
+built via the guide in Tableau Public; Render free backend sleeps
+(30–60s wake) and frontend labels fallback instead of pretending.

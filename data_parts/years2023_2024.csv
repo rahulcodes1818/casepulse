@@ -1,0 +1,577 @@
+Year,State,CrimeHead,Registered,Chargesheeted,TrialCompleted,ConvictedCases,PendingTrial,PersonsArrested,PersonsChargesheeted,PersonsConvicted,SourceURL
+2023,Andhra Pradesh,All IPC,153867,145592,91779,57578,235479,91076,239687,78151,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Arunachal Pradesh,All IPC,2505,1328,616,193,27720,1939,1662,216,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Assam,All IPC,49884,38510,25588,3938,247927,51858,47309,4664,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Bihar,All IPC,231627,198069,17137,7368,1762042,177387,291774,12856,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Chhattisgarh,All IPC,67961,53748,39335,11648,237558,92475,89504,15021,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Goa,All IPC,2094,1506,1388,358,15408,1745,2486,441,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Gujarat,All IPC,170657,149848,186366,86539,1282532,164866,218056,91107,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Haryana,All IPC,129294,57009,33695,10395,279797,103719,97468,15645,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Himachal Pradesh,All IPC,13505,11210,6352,1755,118177,8700,19284,2349,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Jharkhand,All IPC,50187,33104,22449,5800,176918,39471,52841,6538,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Karnataka,All IPC,148648,124414,110857,39865,460941,136465,217840,43780,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Kerala,All IPC,258538,243347,216375,192341,762351,204595,299081,207429,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Madhya Pradesh,All IPC,297689,249002,163255,81710,1129972,134652,435802,118954,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Maharashtra,All IPC,385623,286189,160640,79164,2231851,262947,456206,84969,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Manipur,All IPC,19192,247,41,14,5770,913,313,16,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Meghalaya,All IPC,2730,639,766,243,13765,822,1054,321,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Mizoram,All IPC,3281,2050,2012,1913,3078,2459,2448,2228,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Nagaland,All IPC,1050,501,200,162,2681,924,678,189,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Odisha,All IPC,170022,126770,51510,15112,939284,53412,241839,16031,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Punjab,All IPC,44872,32461,21876,8068,120497,64147,53314,12119,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Rajasthan,All IPC,234985,110859,68803,33303,676448,175649,193354,51489,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Sikkim,All IPC,511,169,226,41,657,373,216,44,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Tamil Nadu,All IPC,203804,152361,137543,80417,580151,370079,219372,91364,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Telangana,All IPC,156737,111249,65127,38489,364899,57054,186721,46754,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Tripura,All IPC,3814,3038,1618,440,20463,2831,6363,747,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Uttar Pradesh,All IPC,428794,343841,120074,89902,1785867,493035,834603,166173,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Uttarakhand,All IPC,17094,11361,5545,3030,70382,9295,20745,3743,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,West Bengal,All IPC,156237,143358,55162,4688,1780452,130010,375000,6262,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,A&N Islands,All IPC,587,449,252,70,5072,519,687,80,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Chandigarh,All IPC,3285,1400,1263,571,7159,2209,2366,873,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,D&N Haveli and Daman & Diu,All IPC,761,629,474,37,2031,1154,1095,52,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Delhi,All IPC,324257,96054,57003,44515,404573,122892,115541,48270,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Jammu & Kashmir,All IPC,25127,20363,11515,6403,111244,38055,37547,7571,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Ladakh,All IPC,459,314,252,229,511,400,421,370,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Lakshadweep,All IPC,76,41,59,23,189,43,60,28,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Puducherry,All IPC,3348,2205,1214,706,16204,4854,3552,795,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2023PartIII2.pdf
+2023,Andhra Pradesh,Murder,922,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Arunachal Pradesh,Murder,57,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Assam,Murder,1025,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Bihar,Murder,2862,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chhattisgarh,Murder,958,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Goa,Murder,26,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Gujarat,Murder,968,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Haryana,Murder,1042,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Himachal Pradesh,Murder,93,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jharkhand,Murder,1463,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Karnataka,Murder,1322,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Kerala,Murder,352,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Madhya Pradesh,Murder,1832,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Maharashtra,Murder,2208,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Manipur,Murder,151,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Meghalaya,Murder,62,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Mizoram,Murder,24,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Nagaland,Murder,19,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Odisha,Murder,1362,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Punjab,Murder,681,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Rajasthan,Murder,1804,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Sikkim,Murder,12,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tamil Nadu,Murder,1681,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Telangana,Murder,954,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tripura,Murder,101,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttar Pradesh,Murder,3206,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttarakhand,Murder,183,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,West Bengal,Murder,1686,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,A&N Islands,Murder,8,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chandigarh,Murder,17,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,D&N Haveli and Daman & Diu,Murder,20,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Delhi,Murder,506,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jammu & Kashmir,Murder,84,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Ladakh,Murder,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Lakshadweep,Murder,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Puducherry,Murder,28,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Andhra Pradesh,Rape,438,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Arunachal Pradesh,Rape,71,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Assam,Rape,989,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Bihar,Rape,902,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chhattisgarh,Rape,1171,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Goa,Rape,97,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Gujarat,Rape,634,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Haryana,Rape,1772,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Himachal Pradesh,Rape,344,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jharkhand,Rape,1221,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Karnataka,Rape,656,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Kerala,Rape,843,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Madhya Pradesh,Rape,2979,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Maharashtra,Rape,2930,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Manipur,Rape,27,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Meghalaya,Rape,66,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Mizoram,Rape,36,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Nagaland,Rape,10,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Odisha,Rape,1195,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Punjab,Rape,457,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Rajasthan,Rape,5078,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Sikkim,Rape,9,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tamil Nadu,Rape,365,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Telangana,Rape,817,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tripura,Rape,57,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttar Pradesh,Rape,3516,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttarakhand,Rape,421,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,West Bengal,Rape,1110,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,A&N Islands,Rape,14,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chandigarh,Rape,102,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,D&N Haveli and Daman & Diu,Rape,6,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Delhi,Rape,1094,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jammu & Kashmir,Rape,231,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Ladakh,Rape,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Lakshadweep,Rape,1,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Puducherry,Rape,9,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Andhra Pradesh,Theft,12443,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Arunachal Pradesh,Theft,842,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Assam,Theft,9760,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Bihar,Theft,47737,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chhattisgarh,Theft,7484,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Goa,Theft,461,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Gujarat,Theft,21254,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Haryana,Theft,29191,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Himachal Pradesh,Theft,655,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jharkhand,Theft,10965,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Karnataka,Theft,24966,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Kerala,Theft,4686,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Madhya Pradesh,Theft,35657,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Maharashtra,Theft,89259,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Manipur,Theft,2394,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Meghalaya,Theft,932,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Mizoram,Theft,1167,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Nagaland,Theft,430,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Odisha,Theft,16851,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Punjab,Theft,7559,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Rajasthan,Theft,41416,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Sikkim,Theft,46,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tamil Nadu,Theft,17788,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Telangana,Theft,16191,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tripura,Theft,279,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttar Pradesh,Theft,43897,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttarakhand,Theft,3001,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,West Bengal,Theft,9328,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,A&N Islands,Theft,65,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chandigarh,Theft,1412,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,D&N Haveli and Daman & Diu,Theft,129,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Delhi,Theft,228537,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jammu & Kashmir,Theft,2361,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Ladakh,Theft,15,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Lakshadweep,Theft,20,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Puducherry,Theft,402,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Andhra Pradesh,Robbery,197,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Arunachal Pradesh,Robbery,35,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Assam,Robbery,679,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Bihar,Robbery,2257,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chhattisgarh,Robbery,373,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Goa,Robbery,11,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Gujarat,Robbery,541,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Haryana,Robbery,648,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Himachal Pradesh,Robbery,8,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jharkhand,Robbery,487,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Karnataka,Robbery,1842,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Kerala,Robbery,884,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Madhya Pradesh,Robbery,1251,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Maharashtra,Robbery,5942,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Manipur,Robbery,330,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Meghalaya,Robbery,55,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Mizoram,Robbery,18,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Nagaland,Robbery,10,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Odisha,Robbery,2956,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Punjab,Robbery,107,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Rajasthan,Robbery,1602,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Sikkim,Robbery,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tamil Nadu,Robbery,2212,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Telangana,Robbery,526,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tripura,Robbery,5,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttar Pradesh,Robbery,1354,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttarakhand,Robbery,195,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,West Bengal,Robbery,285,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,A&N Islands,Robbery,5,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chandigarh,Robbery,17,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,D&N Haveli and Daman & Diu,Robbery,6,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Delhi,Robbery,1654,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jammu & Kashmir,Robbery,91,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Ladakh,Robbery,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Lakshadweep,Robbery,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Puducherry,Robbery,14,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Andhra Pradesh,Dacoity,33,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Arunachal Pradesh,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Assam,Dacoity,86,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Bihar,Dacoity,223,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chhattisgarh,Dacoity,58,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Goa,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Gujarat,Dacoity,136,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Haryana,Dacoity,122,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Himachal Pradesh,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jharkhand,Dacoity,113,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Karnataka,Dacoity,179,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Kerala,Dacoity,75,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Madhya Pradesh,Dacoity,55,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Maharashtra,Dacoity,586,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Manipur,Dacoity,1213,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Meghalaya,Dacoity,13,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Mizoram,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Nagaland,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Odisha,Dacoity,370,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Punjab,Dacoity,48,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Rajasthan,Dacoity,113,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Sikkim,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tamil Nadu,Dacoity,133,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Telangana,Dacoity,50,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Tripura,Dacoity,4,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttar Pradesh,Dacoity,73,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Uttarakhand,Dacoity,11,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,West Bengal,Dacoity,54,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,A&N Islands,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Chandigarh,Dacoity,3,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,D&N Haveli and Daman & Diu,Dacoity,1,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Delhi,Dacoity,29,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Jammu & Kashmir,Dacoity,3,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Ladakh,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Lakshadweep,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Puducherry,Dacoity,4,,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf
+2023,Andhra Pradesh,Kidnapping,746,507,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Arunachal Pradesh,Kidnapping,64,27,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Assam,Kidnapping,3563,2900,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Bihar,Kidnapping,14371,9110,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Chhattisgarh,Kidnapping,2991,686,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Goa,Kidnapping,77,12,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Gujarat,Kidnapping,1792,674,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Haryana,Kidnapping,4149,583,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Himachal Pradesh,Kidnapping,439,58,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Jharkhand,Kidnapping,1664,1278,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Karnataka,Kidnapping,3744,261,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Kerala,Kidnapping,306,331,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Madhya Pradesh,Kidnapping,11768,2921,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Maharashtra,Kidnapping,13106,2732,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Manipur,Kidnapping,89,12,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Meghalaya,Kidnapping,94,21,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Mizoram,Kidnapping,5,1,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Nagaland,Kidnapping,37,14,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Odisha,Kidnapping,6125,936,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Punjab,Kidnapping,1574,938,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Rajasthan,Kidnapping,9882,2932,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Sikkim,Kidnapping,36,1,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Tamil Nadu,Kidnapping,496,231,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Telangana,Kidnapping,3174,1004,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Tripura,Kidnapping,132,88,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Uttar Pradesh,Kidnapping,16663,7883,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Uttarakhand,Kidnapping,1264,158,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,West Bengal,Kidnapping,8233,5560,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,A&N Islands,Kidnapping,22,5,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Chandigarh,Kidnapping,161,11,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,D&N Haveli and Daman & Diu,Kidnapping,49,5,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Delhi,Kidnapping,5715,421,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Jammu & Kashmir,Kidnapping,1004,330,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Ladakh,Kidnapping,5,2,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Lakshadweep,Kidnapping,0,0,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Puducherry,Kidnapping,24,2,,,,,,,https://www.ncrb.gov.in/uploads/files/1CrimeinIndia2023PartI1.pdf;https://sansad.in/getFile/loksabhaquestions/annex/187/AU5178_hLoMuj.pdf?source=pqals
+2023,Andhra Pradesh,Cyber Crime,2341,513,132,2,1768,485,722,2,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Arunachal Pradesh,Cyber Crime,24,1,0,0,14,2,1,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Assam,Cyber Crime,909,521,123,2,2333,903,659,2,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Bihar,Cyber Crime,4450,2052,4,2,4865,2634,2570,9,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Chhattisgarh,Cyber Crime,473,389,37,5,1279,616,549,8,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Goa,Cyber Crime,86,18,0,0,96,106,25,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Gujarat,Cyber Crime,1995,945,86,4,4062,2081,2055,4,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Haryana,Cyber Crime,751,547,67,14,1927,1246,1132,21,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Himachal Pradesh,Cyber Crime,127,33,12,2,288,17,39,2,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Jharkhand,Cyber Crime,1079,551,299,114,1933,1157,1176,121,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Karnataka,Cyber Crime,21889,2767,104,44,2379,1107,3480,49,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Kerala,Cyber Crime,3295,386,124,6,1932,462,480,6,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Madhya Pradesh,Cyber Crime,685,445,209,82,2874,493,555,105,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Maharashtra,Cyber Crime,8103,1914,133,10,9485,3248,2640,13,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Manipur,Cyber Crime,3,0,0,0,9,3,0,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Meghalaya,Cyber Crime,64,3,0,0,47,0,3,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Mizoram,Cyber Crime,31,13,0,0,46,28,16,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Nagaland,Cyber Crime,2,1,0,0,3,1,1,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Odisha,Cyber Crime,2348,295,39,5,1877,487,574,18,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Punjab,Cyber Crime,511,197,49,5,714,498,242,8,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Rajasthan,Cyber Crime,2435,763,111,44,3100,1112,1117,48,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Sikkim,Cyber Crime,12,2,1,0,1,4,2,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Tamil Nadu,Cyber Crime,4121,290,85,27,998,1190,459,32,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Telangana,Cyber Crime,18236,2439,672,22,4595,1011,4969,26,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Tripura,Cyber Crime,36,16,3,1,43,16,17,1,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Uttar Pradesh,Cyber Crime,10794,4582,812,443,24345,6537,6960,556,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Uttarakhand,Cyber Crime,494,239,34,22,718,225,297,26,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,West Bengal,Cyber Crime,309,296,15,0,1738,160,413,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,A&N Islands,Cyber Crime,47,24,2,0,50,8,26,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Chandigarh,Cyber Crime,23,10,3,1,42,19,20,1,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,D&N Haveli and Daman & Diu,Cyber Crime,6,5,0,0,15,8,5,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Delhi,Cyber Crime,407,197,46,26,803,310,272,42,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Jammu & Kashmir,Cyber Crime,185,63,8,3,227,104,92,4,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Ladakh,Cyber Crime,1,0,0,0,1,0,0,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Lakshadweep,Cyber Crime,1,0,0,0,0,0,0,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2023,Puducherry,Cyber Crime,147,9,0,0,31,31,16,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2023PartII2.pdf
+2024,Andhra Pradesh,All IPC,116076,88468,53717,23682,240630,83164,173621,35115,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Arunachal Pradesh,All IPC,2479,1296,477,162,28387,1918,1836,201,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Assam,All IPC,39816,30974,25561,5702,241524,38140,36529,6244,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Bihar,All IPC,238753,162494,22281,8684,1903357,148860,270426,13505,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Chhattisgarh,All IPC,72410,59694,40056,12271,252180,97472,101710,16929,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Goa,All IPC,2121,1606,1184,203,15670,1707,2899,263,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Gujarat,All IPC,165419,151631,173602,97550,1261004,143579,212585,100744,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Haryana,All IPC,113101,50788,42885,10666,285654,90578,88342,15369,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Himachal Pradesh,All IPC,12071,9458,6835,1510,118969,6960,16292,2056,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Jharkhand,All IPC,47250,25819,28933,8901,173900,32788,36344,9808,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Karnataka,All IPC,138784,107811,75721,32059,485901,112056,192894,35974,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Kerala,All IPC,184528,167730,154815,129062,772033,112317,225260,139067,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Madhya Pradesh,All IPC,282874,233892,180021,67107,1131859,126954,408443,97248,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Maharashtra,All IPC,383044,291076,166286,84595,2341915,200004,435262,89359,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Manipur,All IPC,4572,199,66,22,5873,682,228,23,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Meghalaya,All IPC,3233,540,690,175,13433,904,823,232,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Mizoram,All IPC,2701,1889,1641,1568,3269,2306,2318,1809,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Nagaland,All IPC,802,436,276,158,2838,717,573,182,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Odisha,All IPC,171193,102417,54913,16519,985218,32997,167147,16948,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Punjab,All IPC,47677,28458,19032,6613,129403,64469,46022,9804,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Rajasthan,All IPC,213352,106392,66074,30323,711297,167933,180124,48578,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Sikkim,All IPC,507,418,222,45,849,406,584,50,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Tamil Nadu,All IPC,197149,176074,134916,82327,616597,387106,240154,91941,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Telangana,All IPC,190704,135580,64414,38938,397588,79698,208554,51016,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Tripura,All IPC,2994,2214,2107,623,19868,2191,4287,1132,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Uttar Pradesh,All IPC,430552,339659,160562,135713,1964501,479987,868674,233134,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Uttarakhand,All IPC,15853,13081,4935,3012,77861,7418,19088,3636,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,West Bengal,All IPC,157909,139603,38632,2750,1880819,95455,223746,4167,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,A&N Islands,All IPC,522,347,294,87,5106,268,528,123,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Chandigarh,All IPC,3621,1087,977,456,7145,1977,1683,717,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,D&N Haveli and Daman & Diu,All IPC,540,496,214,18,2305,734,807,29,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Delhi,All IPC,275402,88063,50305,37269,434981,113561,106963,38661,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Jammu & Kashmir,All IPC,22577,18099,11178,5747,113598,30514,32135,6730,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Ladakh,All IPC,460,396,295,258,591,420,435,286,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Lakshadweep,All IPC,47,34,6,3,217,40,195,10,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Puducherry,All IPC,3515,2449,364,320,18282,5832,4144,351,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf;https://www.ncrb.gov.in/uploads/files/3CrimeinIndia2024-VolumeIII1.pdf
+2024,Andhra Pradesh,Murder,898,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Arunachal Pradesh,Murder,50,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Assam,Murder,933,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Bihar,Murder,2787,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chhattisgarh,Murder,1024,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Goa,Murder,30,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Gujarat,Murder,964,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Haryana,Murder,956,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Himachal Pradesh,Murder,84,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jharkhand,Murder,1472,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Karnataka,Murder,1228,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Kerala,Murder,338,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Madhya Pradesh,Murder,1813,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Maharashtra,Murder,2168,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Manipur,Murder,83,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Meghalaya,Murder,84,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Mizoram,Murder,37,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Nagaland,Murder,17,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Odisha,Murder,1258,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Punjab,Murder,762,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Rajasthan,Murder,1607,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Sikkim,Murder,14,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tamil Nadu,Murder,1565,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Telangana,Murder,1040,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tripura,Murder,116,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttar Pradesh,Murder,3218,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttarakhand,Murder,213,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,West Bengal,Murder,1624,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,A&N Islands,Murder,11,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chandigarh,Murder,22,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,D&N Haveli and Daman & Diu,Murder,11,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Delhi,Murder,504,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jammu & Kashmir,Murder,90,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Ladakh,Murder,1,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Lakshadweep,Murder,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Puducherry,Murder,27,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Andhra Pradesh,Rape,441,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Arunachal Pradesh,Rape,76,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Assam,Rape,927,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Bihar,Rape,1165,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chhattisgarh,Rape,1171,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Goa,Rape,105,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Gujarat,Rape,661,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Haryana,Rape,1391,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Himachal Pradesh,Rape,324,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jharkhand,Rape,1073,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Karnataka,Rape,671,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Kerala,Rape,940,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Madhya Pradesh,Rape,3061,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Maharashtra,Rape,3091,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Manipur,Rape,19,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Meghalaya,Rape,57,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Mizoram,Rape,20,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Nagaland,Rape,14,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Odisha,Rape,1268,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Punjab,Rape,475,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Rajasthan,Rape,4871,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Sikkim,Rape,7,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tamil Nadu,Rape,419,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Telangana,Rape,1148,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tripura,Rape,64,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttar Pradesh,Rape,3209,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttarakhand,Rape,305,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,West Bengal,Rape,1118,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,A&N Islands,Rape,7,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chandigarh,Rape,96,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,D&N Haveli and Daman & Diu,Rape,11,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Delhi,Rape,1058,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jammu & Kashmir,Rape,261,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Ladakh,Rape,1,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Lakshadweep,Rape,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Puducherry,Rape,9,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Andhra Pradesh,Theft,12022,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Arunachal Pradesh,Theft,699,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Assam,Theft,7876,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Bihar,Theft,47535,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chhattisgarh,Theft,7279,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Goa,Theft,317,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Gujarat,Theft,16130,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Haryana,Theft,26509,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Himachal Pradesh,Theft,556,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jharkhand,Theft,11166,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Karnataka,Theft,22396,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Kerala,Theft,4837,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Madhya Pradesh,Theft,34492,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Maharashtra,Theft,80620,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Manipur,Theft,1687,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Meghalaya,Theft,1208,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Mizoram,Theft,959,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Nagaland,Theft,333,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Odisha,Theft,17381,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Punjab,Theft,5623,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Rajasthan,Theft,43869,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Sikkim,Theft,30,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tamil Nadu,Theft,16032,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Telangana,Theft,21269,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tripura,Theft,226,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttar Pradesh,Theft,43598,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttarakhand,Theft,2913,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,West Bengal,Theft,9290,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,A&N Islands,Theft,43,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chandigarh,Theft,1600,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,D&N Haveli and Daman & Diu,Theft,53,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Delhi,Theft,180973,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jammu & Kashmir,Theft,2043,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Ladakh,Theft,18,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Lakshadweep,Theft,9,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Puducherry,Theft,354,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Andhra Pradesh,Robbery,244,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Arunachal Pradesh,Robbery,29,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Assam,Robbery,443,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Bihar,Robbery,1977,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chhattisgarh,Robbery,413,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Goa,Robbery,13,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Gujarat,Robbery,499,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Haryana,Robbery,670,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Himachal Pradesh,Robbery,10,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jharkhand,Robbery,438,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Karnataka,Robbery,1567,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Kerala,Robbery,705,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Madhya Pradesh,Robbery,943,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Maharashtra,Robbery,4731,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Manipur,Robbery,73,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Meghalaya,Robbery,30,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Mizoram,Robbery,10,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Nagaland,Robbery,14,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Odisha,Robbery,2582,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Punjab,Robbery,224,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Rajasthan,Robbery,1800,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Sikkim,Robbery,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tamil Nadu,Robbery,1837,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Telangana,Robbery,758,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tripura,Robbery,11,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttar Pradesh,Robbery,1163,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttarakhand,Robbery,141,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,West Bengal,Robbery,213,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,A&N Islands,Robbery,1,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chandigarh,Robbery,45,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,D&N Haveli and Daman & Diu,Robbery,5,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Delhi,Robbery,1510,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jammu & Kashmir,Robbery,34,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Ladakh,Robbery,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Lakshadweep,Robbery,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Puducherry,Robbery,10,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Andhra Pradesh,Dacoity,33,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Arunachal Pradesh,Dacoity,3,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Assam,Dacoity,72,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Bihar,Dacoity,238,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chhattisgarh,Dacoity,55,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Goa,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Gujarat,Dacoity,96,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Haryana,Dacoity,80,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Himachal Pradesh,Dacoity,4,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jharkhand,Dacoity,89,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Karnataka,Dacoity,158,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Kerala,Dacoity,63,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Madhya Pradesh,Dacoity,69,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Maharashtra,Dacoity,458,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Manipur,Dacoity,98,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Meghalaya,Dacoity,9,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Mizoram,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Nagaland,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Odisha,Dacoity,358,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Punjab,Dacoity,40,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Rajasthan,Dacoity,124,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Sikkim,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tamil Nadu,Dacoity,111,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Telangana,Dacoity,68,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tripura,Dacoity,4,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttar Pradesh,Dacoity,57,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttarakhand,Dacoity,14,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,West Bengal,Dacoity,50,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,A&N Islands,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chandigarh,Dacoity,3,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,D&N Haveli and Daman & Diu,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Delhi,Dacoity,29,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jammu & Kashmir,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Ladakh,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Lakshadweep,Dacoity,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Puducherry,Dacoity,2,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Andhra Pradesh,Kidnapping,468,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Arunachal Pradesh,Kidnapping,60,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Assam,Kidnapping,1787,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Bihar,Kidnapping,7305,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chhattisgarh,Kidnapping,3382,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Goa,Kidnapping,94,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Gujarat,Kidnapping,1247,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Haryana,Kidnapping,3200,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Himachal Pradesh,Kidnapping,393,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jharkhand,Kidnapping,882,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Karnataka,Kidnapping,3996,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Kerala,Kidnapping,220,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Madhya Pradesh,Kidnapping,11847,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Maharashtra,Kidnapping,13733,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Manipur,Kidnapping,122,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Meghalaya,Kidnapping,94,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Mizoram,Kidnapping,1,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Nagaland,Kidnapping,31,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Odisha,Kidnapping,6814,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Punjab,Kidnapping,230,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Rajasthan,Kidnapping,9083,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Sikkim,Kidnapping,33,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tamil Nadu,Kidnapping,255,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Telangana,Kidnapping,3372,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Tripura,Kidnapping,50,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttar Pradesh,Kidnapping,12163,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Uttarakhand,Kidnapping,1123,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,West Bengal,Kidnapping,7717,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,A&N Islands,Kidnapping,17,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Chandigarh,Kidnapping,181,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,D&N Haveli and Daman & Diu,Kidnapping,46,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Delhi,Kidnapping,5580,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Jammu & Kashmir,Kidnapping,530,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Ladakh,Kidnapping,3,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Puducherry,Kidnapping,20,,,,,,,,https://www.ncrb.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf
+2024,Andhra Pradesh,Cyber Crime,2528,379,196,4,1888,735,685,4,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Arunachal Pradesh,Cyber Crime,78,1,0,0,15,4,1,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Assam,Cyber Crime,408,250,79,5,2495,360,285,5,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Bihar,Cyber Crime,6380,917,12,8,5770,1333,1462,8,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Chhattisgarh,Cyber Crime,660,510,114,15,1679,574,576,17,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Goa,Cyber Crime,77,3,2,0,95,43,3,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Gujarat,Cyber Crime,1592,859,156,10,4774,1727,1734,13,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Haryana,Cyber Crime,1815,688,82,18,2532,2230,1543,28,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Himachal Pradesh,Cyber Crime,148,30,19,0,321,35,41,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Jharkhand,Cyber Crime,1423,446,187,142,2192,859,776,175,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Karnataka,Cyber Crime,21993,5185,283,65,3595,1046,5882,65,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Kerala,Cyber Crime,2962,413,80,18,2257,828,572,21,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Madhya Pradesh,Cyber Crime,1081,661,169,81,3319,887,1166,134,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Maharashtra,Cyber Crime,9922,1889,92,6,11305,2526,2668,7,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Manipur,Cyber Crime,5,0,0,0,9,0,0,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Meghalaya,Cyber Crime,97,3,0,0,50,2,3,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Mizoram,Cyber Crime,50,27,30,29,43,38,36,40,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Nagaland,Cyber Crime,14,1,0,0,4,5,1,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Odisha,Cyber Crime,2501,272,20,0,2129,473,536,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Punjab,Cyber Crime,888,182,53,11,840,642,329,32,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Rajasthan,Cyber Crime,1527,764,87,45,3781,1187,1174,62,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Sikkim,Cyber Crime,15,1,1,0,1,0,1,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Tamil Nadu,Cyber Crime,5793,554,82,26,1461,1874,875,28,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Telangana,Cyber Crime,27230,3177,788,230,6428,2171,4359,257,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Tripura,Cyber Crime,33,14,0,0,57,7,16,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Uttar Pradesh,Cyber Crime,11073,6644,1931,1847,29083,7725,9865,2353,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Uttarakhand,Cyber Crime,543,256,14,7,982,203,369,10,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,West Bengal,Cyber Crime,282,311,24,11,2031,154,385,17,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,A&N Islands,Cyber Crime,28,12,4,0,58,5,18,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Chandigarh,Cyber Crime,116,23,5,0,59,60,49,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,D&N Haveli and Daman & Diu,Cyber Crime,5,4,0,0,19,12,12,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Delhi,Cyber Crime,404,322,52,16,1055,335,387,20,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Jammu & Kashmir,Cyber Crime,114,40,5,2,262,54,58,2,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Ladakh,Cyber Crime,1,2,0,0,3,2,2,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Lakshadweep,Cyber Crime,0,0,0,0,0,0,0,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf
+2024,Puducherry,Cyber Crime,142,7,0,0,38,8,7,0,https://www.ncrb.gov.in/uploads/files/2CrimeinIndia2024-VolumeII.pdf

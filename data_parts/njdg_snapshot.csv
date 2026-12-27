@@ -1,0 +1,37 @@
+State,CivilPending,CriminalPending,TotalPending,Age0_1,Age1_3,Age3_5,Age5_10,Age10plus,AsOnDate,SourceURL
+Andhra Pradesh,438991,503362,942353,424686,249568,154468,100601,13032,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=28~2&dist_code=
+Arunachal Pradesh,4097,12333,16430,8314,3296,1881,1845,1095,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=12~36&dist_code=
+Assam,117464,489941,607405,305301,168265,83381,42897,7563,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=18~6&dist_code=
+Bihar,558242,3271364,3829606,934575,590232,439241,1107705,757907,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=10~8&dist_code=
+Chhattisgarh,88528,405214,493742,277168,127573,65004,23014,985,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=22~18&dist_code=
+Goa,28415,33458,61873,28664,11983,7358,10154,3714,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=30~30&dist_code=
+Gujarat,315031,1298307,1613338,935064,353895,150614,131680,42131,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=24~17&dist_code=
+Haryana,443590,1069867,1513457,738660,407951,227944,134775,4127,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=6~14&dist_code=
+Himachal Pradesh,178723,337598,516321,311794,95830,49526,52946,6243,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=2~5&dist_code=
+Jammu & Kashmir,128696,253293,381989,179367,82908,51651,51969,16114,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=1~12&dist_code=
+Jharkhand,102399,481174,583573,248352,128516,79034,94218,33457,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=20~7&dist_code=
+Karnataka,1046814,1258466,2305280,1228512,516973,244249,245416,70154,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=29~3&dist_code=
+Kerala,522332,1160823,1683155,814551,422415,196763,218387,31164,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=32~4&dist_code=
+Madhya Pradesh,442048,1770604,2212652,1011429,569601,348694,258994,23935,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=23~23&dist_code=
+Maharashtra,1794239,4559634,6353873,2594642,1442576,849750,1015851,451427,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=27~1&dist_code=
+Manipur,9540,5755,15295,8749,2408,1520,1992,626,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=14~25&dist_code=
+Meghalaya,5653,15334,20987,10534,3496,2128,2802,2027,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=17~21&dist_code=
+Mizoram,4630,5695,10325,7587,1852,518,347,21,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=15~19&dist_code=
+Nagaland,864,2822,3686,1515,726,514,704,227,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=13~34&dist_code=
+Odisha,270585,1643852,1914437,560065,403567,276393,409424,265025,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=21~11&dist_code=
+Punjab,382571,653599,1036170,705492,219917,73044,34975,2742,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=3~22&dist_code=
+Rajasthan,472198,2159293,2631491,1079840,638853,421254,450074,41472,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=8~9&dist_code=
+Sikkim,1041,1427,2468,1948,428,63,25,4,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=11~24&dist_code=
+Tamil Nadu,693903,1067948,1761851,1028738,358599,175576,152595,46344,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=33~10&dist_code=
+Telangana,346148,679368,1025516,447413,265150,189434,109098,14425,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=36~29&dist_code=
+Tripura,14158,60721,74879,59620,8435,3945,2391,488,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=16~20&dist_code=
+Uttar Pradesh,1893476,13410737,15304213,6903800,2355531,1647993,2365887,2033183,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=9~13&dist_code=
+Uttarakhand,51678,255485,307163,152924,73973,38965,36174,5127,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=5~15&dist_code=
+West Bengal,664453,3683418,4347871,1642445,878124,418386,697795,711488,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=19~16&dist_code=
+A&N Islands,4403,5008,9411,2813,1772,1296,2163,1367,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=35~28&dist_code=
+Chandigarh,24135,116743,140878,105811,24734,6165,3840,328,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=4~27&dist_code=
+D&N Haveli and Daman & Diu,3906,4836,8742,3923,2111,1293,1158,257,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=38~38&dist_code=
+Delhi,221744,1537074,1758818,977402,402115,175485,174569,29248,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=7~26&dist_code=
+Ladakh,820,1020,1840,1245,335,185,66,9,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=37~33&dist_code=
+Lakshadweep,144,427,571,244,156,95,53,23,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=31~37&dist_code=
+Puducherry,11696,26305,38001,20059,7313,4412,4459,1758,2026-12-27,https://njdg.ecourts.gov.in/njdg_v3/?p=home/index&state_code=34~35&dist_code=

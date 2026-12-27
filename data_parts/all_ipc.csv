@@ -1,0 +1,323 @@
+Year,State,CrimeHead,Registered,Chargesheeted,TrialCompleted,ConvictedCases,PendingTrial,PersonsArrested,PersonsChargesheeted,PersonsConvicted,SourceURL
+2014,A&N Islands,All IPC,746,582,1295,608,6242,851,714,767,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Andhra Pradesh,All IPC,114604,89858,61834,17860,175442,166211,149862,23717,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Arunachal Pradesh,All IPC,2843,1584,130,76,19464,3162,2473,111,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Assam,All IPC,94337,43322,21648,2845,136900,147268,51751,3394,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Bihar,All IPC,177595,111020,48414,4859,734455,259154,202396,10530,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Chandigarh,All IPC,3221,1841,2237,894,6305,2913,2833,1365,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Chhattisgarh,All IPC,58200,48509,44539,20718,169860,75370,76657,27714,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,D&N Haveli,All IPC,277,209,109,12,2547,406,400,17,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Daman & Diu,All IPC,233,132,401,41,237,343,225,26,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Delhi,All IPC,155654,37541,26037,11366,146580,63786,47613,14596,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Goa,All IPC,4466,2509,1367,289,9627,4057,3609,374,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Gujarat,All IPC,131385,112932,72577,31354,791673,180946,183920,35454,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Haryana,All IPC,79947,44398,40741,11820,134797,77368,73826,17492,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Himachal Pradesh,All IPC,14160,11017,6008,1811,73039,19355,18835,2600,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Jammu & Kashmir,All IPC,23848,17314,12907,5082,78180,36612,35726,6075,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Jharkhand,All IPC,45335,34794,21471,5781,79842,58570,61200,7875,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Karnataka,All IPC,137338,102889,83802,32241,279548,205379,178137,37022,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Kerala,All IPC,206789,192688,138840,108011,581405,249069,245105,117357,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Lakshadweep,All IPC,81,24,60,41,94,51,91,84,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Madhya Pradesh,All IPC,272423,226091,142051,76016,607055,399382,397931,132649,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Maharashtra,All IPC,249834,162992,104982,20284,1411492,338308,315749,27034,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Manipur,All IPC,3641,294,97,29,3036,1744,296,31,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Meghalaya,All IPC,3679,1944,299,197,12871,3316,2326,224,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Mizoram,All IPC,2140,2095,2160,2007,1580,2404,2487,2211,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Nagaland,All IPC,1157,766,711,602,1100,1140,923,598,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Odisha,All IPC,74569,57721,41992,6874,410751,106903,101693,8858,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Puducherry,All IPC,3584,3030,1099,770,6911,4325,3854,1224,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Punjab,All IPC,37162,22313,25020,8874,76358,46638,36914,14277,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Rajasthan,All IPC,210418,107406,84863,48208,471104,207601,202874,93365,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Sikkim,All IPC,1065,763,627,311,663,2063,1744,316,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Tamil Nadu,All IPC,193200,168666,178569,117651,297504,261812,244531,144403,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Telangana,All IPC,106830,81744,55548,21445,197969,145550,127393,25203,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Tripura,All IPC,5499,4229,2329,468,13165,6601,9111,575,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Uttar Pradesh,All IPC,240475,146818,72847,38754,544144,481178,357349,89464,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,Uttarakhand,All IPC,9156,5504,4931,2614,25369,11133,10441,3589,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2014,West Bengal,All IPC,185672,152001,38844,4331,950509,219526,193425,7126,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,A&N Islands,All IPC,862,566,395,125,6412,814,751,140,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Andhra Pradesh,All IPC,110693,91857,69299,21847,170400,147709,140180,26613,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Arunachal Pradesh,All IPC,2968,1973,158,49,21001,3343,2662,52,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Assam,All IPC,103616,48612,29457,3483,155675,114391,54216,3902,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Bihar,All IPC,176973,109158,41780,5354,797911,236546,179729,9141,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Chandigarh,All IPC,3248,1997,3138,1369,5164,3817,3451,2045,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Chhattisgarh,All IPC,56692,44477,39190,21326,170683,79429,80551,26995,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,D&N Haveli,All IPC,269,174,141,11,2580,400,362,13,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Daman & Diu,All IPC,302,165,148,8,248,383,305,12,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Delhi,All IPC,191377,44079,19974,9828,169576,70023,56519,12143,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Goa,All IPC,3074,2619,1514,288,10669,3525,3816,368,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Gujarat,All IPC,126935,105833,63851,23367,832979,174512,173571,26869,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Haryana,All IPC,84466,44175,37942,11508,140967,74121,69950,17365,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Himachal Pradesh,All IPC,14007,11275,7032,1934,76349,18839,18726,2775,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Jammu & Kashmir,All IPC,23583,18973,13762,5288,78915,39632,38692,6586,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Jharkhand,All IPC,45050,27175,24558,4647,81604,36790,38147,7019,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Karnataka,All IPC,138847,97631,73299,28306,295998,164785,159094,31020,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Kerala,All IPC,257074,244145,190791,157102,631207,289780,285207,167798,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Lakshadweep,All IPC,50,36,42,30,81,29,48,74,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Madhya Pradesh,All IPC,268614,223867,153384,74088,624175,398757,401153,125167,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Maharashtra,All IPC,275414,174492,110501,36450,1459178,342519,310696,46491,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Manipur,All IPC,3847,460,75,33,3407,1219,475,47,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Meghalaya,All IPC,4079,1892,946,354,13733,3418,2235,391,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Mizoram,All IPC,2228,2056,1941,1821,1467,2278,2324,2018,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Nagaland,All IPC,1302,762,762,530,1044,1912,1616,686,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Odisha,All IPC,83360,69197,39066,3692,440586,101639,96292,6070,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Puducherry,All IPC,3440,2576,1007,866,3601,4220,3563,871,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Punjab,All IPC,37983,23457,25431,8543,74005,44669,41116,14978,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Rajasthan,All IPC,198080,99640,81129,46398,477516,185157,191399,84454,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Sikkim,All IPC,766,397,230,93,566,798,659,105,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Tamil Nadu,All IPC,187558,159284,117912,74988,337702,269663,238494,92670,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Telangana,All IPC,106282,87171,51126,19237,210832,117319,127681,26839,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Tripura,All IPC,4692,3289,1799,544,14975,4544,4215,854,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Uttar Pradesh,All IPC,241920,147631,83787,48958,602690,500365,379200,114709,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,Uttarakhand,All IPC,10248,5411,6779,3937,23998,8664,8331,5838,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2015,West Bengal,All IPC,179501,160214,33643,4918,1076089,190587,183735,5904,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,A&N Islands,All IPC,802,582,524,208,6467,751,706,262,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Andhra Pradesh,All IPC,106774,86306,66874,17430,166054,155608,120181,19930,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Arunachal Pradesh,All IPC,2534,1657,498,128,21652,2864,2407,128,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Assam,All IPC,102250,45586,24707,2888,176554,115523,52239,3068,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Bihar,All IPC,164163,130005,41763,5799,886037,233536,198437,10561,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Chandigarh,All IPC,2996,1697,1888,837,4919,2822,2513,1140,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Chhattisgarh,All IPC,55029,46148,46598,20532,170221,69305,69430,25952,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,D&N Haveli,All IPC,244,233,196,21,2617,373,477,35,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Daman & Diu,All IPC,271,236,129,8,345,382,448,9,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Delhi,All IPC,209519,46680,19721,10179,194765,93168,54030,12839,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Goa,All IPC,2692,1582,1292,290,10876,2794,2308,344,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Gujarat,All IPC,147122,128836,65749,23091,895097,198407,193676,26582,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Haryana,All IPC,88527,45766,40787,10971,143994,79748,74821,15472,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Himachal Pradesh,All IPC,13386,10537,6644,1955,79299,18088,17596,2724,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Jammu & Kashmir,All IPC,24501,16515,10873,4523,81210,36255,34396,5453,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Jharkhand,All IPC,40710,24560,16637,3716,89317,36483,29576,4515,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Karnataka,All IPC,148402,105572,82241,41994,313213,172918,154566,44577,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Kerala,All IPC,260097,247657,185884,157283,688624,299307,287413,160606,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Lakshadweep,All IPC,36,31,41,25,72,13,25,52,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Madhya Pradesh,All IPC,264418,221817,135885,70486,668920,389382,379155,105448,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Maharashtra,All IPC,261714,187788,99898,34277,1535393,327965,325182,48318,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Manipur,All IPC,3170,899,135,65,4170,1464,999,86,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Meghalaya,All IPC,3366,1834,1335,826,14130,2112,2902,1156,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Mizoram,All IPC,2425,2144,1681,1589,1891,2704,2542,1831,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Nagaland,All IPC,1376,848,740,433,1148,1143,1039,537,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Odisha,All IPC,81460,67578,37549,3907,470351,98448,101735,7582,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Puducherry,All IPC,4086,3359,1072,992,5895,5025,4892,1037,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Punjab,All IPC,40007,21752,23021,7285,72503,44037,35897,11919,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Rajasthan,All IPC,180398,94245,67335,33576,493772,172990,173111,57728,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Sikkim,All IPC,809,586,320,98,826,831,746,109,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Tamil Nadu,All IPC,179896,139971,125885,73818,350420,287033,201647,97039,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Telangana,All IPC,108991,83319,51616,18384,226526,127300,111360,21792,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Tripura,All IPC,3933,2965,2222,568,14581,4554,3948,792,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Uttar Pradesh,All IPC,282171,173382,71850,42410,700039,566208,448755,97578,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,Uttarakhand,All IPC,10867,5682,3546,1723,26132,10278,9819,2515,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2016,West Bengal,All IPC,176569,146641,37212,3763,1185452,178051,172288,4900,https://sansad.in/getFile/loksabhaquestions/annex/171/AU2570.pdf?source=pqals
+2017,A&N Islands,All IPC,638,640,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Andhra Pradesh,All IPC,132336,111278,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Arunachal Pradesh,All IPC,2565,1365,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Assam,All IPC,104324,42233,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Bihar,All IPC,180573,141098,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Chandigarh,All IPC,3240,1853,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Chhattisgarh,All IPC,58481,46513,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,D&N Haveli,All IPC,266,202,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Daman & Diu,All IPC,367,203,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Delhi,All IPC,232066,52075,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Goa,All IPC,2965,2512,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Gujarat,All IPC,128775,116960,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Haryana,All IPC,97924,46069,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Himachal Pradesh,All IPC,13007,9656,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Jammu & Kashmir,All IPC,22667,17499,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Jharkhand,All IPC,44595,21982,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Karnataka,All IPC,146354,125439,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Kerala,All IPC,235846,234603,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Lakshadweep,All IPC,78,4,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Madhya Pradesh,All IPC,269512,227859,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Maharashtra,All IPC,288879,181681,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Manipur,All IPC,3416,770,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Meghalaya,All IPC,3521,1377,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Mizoram,All IPC,2118,1845,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Nagaland,All IPC,1068,682,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Odisha,All IPC,83583,69182,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Puducherry,All IPC,3883,3501,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Punjab,All IPC,39288,23538,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Rajasthan,All IPC,169941,89026,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Sikkim,All IPC,719,444,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Tamil Nadu,All IPC,178836,144907,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Telangana,All IPC,119858,92677,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Tripura,All IPC,3918,2718,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Uttar Pradesh,All IPC,310084,188491,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,Uttarakhand,All IPC,12889,7987,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2017,West Bengal,All IPC,163999,138642,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Table-17A.2_1.pdf
+2018,A&N Islands,All IPC,706,,304,,,811,,179,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Andhra Pradesh,All IPC,126635,,81457,,,122247,,53644,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Arunachal Pradesh,All IPC,2613,,421,,,2240,,173,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Assam,All IPC,112233,,31912,,,130612,,2198,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Bihar,All IPC,196911,,17186,,,195376,,7842,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Chandigarh,All IPC,3072,,1204,,,3376,,793,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Chhattisgarh,All IPC,60178,,47335,,,77409,,27560,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,D&N Haveli and Daman & Diu,All IPC,574,,801,,,841,,78,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Delhi,All IPC,249012,,20805,,,99875,,13900,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Goa,All IPC,2740,,1291,,,2488,,366,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Gujarat,All IPC,147574,,75126,,,193948,,34923,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Haryana,All IPC,108212,,42374,,,85193,,18924,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Himachal Pradesh,All IPC,14604,,4841,,,14815,,1334,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Jammu & Kashmir,All IPC,24216,,12693,,,33203,,5933,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Jharkhand,All IPC,45287,,14058,,,41951,,4665,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Karnataka,All IPC,126534,,66375,,,152690,,33156,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Kerala,All IPC,186958,,164868,,,227605,,146778,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Lakshadweep,All IPC,48,,0,,,22,,0,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Madhya Pradesh,All IPC,248354,,130958,,,265077,,95644,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Maharashtra,All IPC,346291,,131247,,,348579,,60672,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Manipur,All IPC,2869,,105,,,1525,,50,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Meghalaya,All IPC,2921,,507,,,1752,,152,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Mizoram,All IPC,1774,,755,,,1957,,879,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Nagaland,All IPC,1223,,449,,,1349,,400,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Odisha,All IPC,83769,,21227,,,50184,,1750,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Puducherry,All IPC,3606,,919,,,4837,,727,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Punjab,All IPC,41640,,20636,,,42970,,11363,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Rajasthan,All IPC,171889,,69706,,,147351,,63875,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Sikkim,All IPC,620,,212,,,476,,75,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Tamil Nadu,All IPC,185912,,138498,,,438252,,101548,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Telangana,All IPC,113951,,54660,,,80987,,23403,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Tripura,All IPC,5325,,1593,,,3631,,548,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Uttar Pradesh,All IPC,342355,,90299,,,414112,,144274,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,Uttarakhand,All IPC,14739,,2720,,,9692,,1640,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2018,West Bengal,All IPC,157610,,29465,,,117557,,5240,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,A&N Islands,All IPC,564,,333,,,590,,198,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Andhra Pradesh,All IPC,119229,,58627,,,112387,,31916,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Arunachal Pradesh,All IPC,2590,,126,,,2037,,52,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Assam,All IPC,123512,,24538,,,151434,,1883,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Bihar,All IPC,197935,,21176,,,176442,,5812,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Chandigarh,All IPC,2819,,1257,,,2562,,892,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Chhattisgarh,All IPC,61256,,45308,,,79364,,26834,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,D&N Haveli and Daman & Diu,All IPC,548,,627,,,914,,54,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Delhi,All IPC,299475,,26335,,,100193,,17404,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Goa,All IPC,2465,,1211,,,2535,,387,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Gujarat,All IPC,139503,,84325,,,179788,,40304,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Haryana,All IPC,111323,,37359,,,84826,,14805,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Himachal Pradesh,All IPC,14480,,4619,,,13578,,1369,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Jammu & Kashmir,All IPC,22404,,12305,,,35546,,7109,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Jharkhand,All IPC,50048,,15538,,,32440,,5929,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Karnataka,All IPC,120165,,71111,,,141443,,30743,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Kerala,All IPC,175810,,163888,,,211808,,152801,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Lakshadweep,All IPC,123,,0,,,50,,0,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Madhya Pradesh,All IPC,246470,,139171,,,248618,,96596,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Maharashtra,All IPC,341084,,131156,,,318903,,71945,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Manipur,All IPC,2830,,179,,,1554,,108,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Meghalaya,All IPC,3125,,3689,,,3656,,2139,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Mizoram,All IPC,2379,,1169,,,2301,,1266,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Nagaland,All IPC,1117,,420,,,1150,,410,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Odisha,All IPC,96033,,16231,,,45455,,3724,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Puducherry,All IPC,3167,,773,,,4298,,642,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Punjab,All IPC,44697,,18871,,,49352,,10443,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Rajasthan,All IPC,225306,,74298,,,175449,,75222,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Sikkim,All IPC,632,,86,,,719,,20,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Tamil Nadu,All IPC,168116,,106003,,,339802,,80327,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Telangana,All IPC,118338,,46000,,,75359,,23983,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Tripura,All IPC,5336,,2304,,,3296,,874,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Uttar Pradesh,All IPC,353131,,88418,,,387852,,120689,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,Uttarakhand,All IPC,12081,,5591,,,9381,,4955,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2019,West Bengal,All IPC,157506,,32634,,,123697,,4197,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,A&N Islands,All IPC,482,,234,,,601,,234,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Andhra Pradesh,All IPC,188997,,56729,,,126736,,75528,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Arunachal Pradesh,All IPC,2244,,52,,,2153,,16,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Assam,All IPC,111558,,14598,,,133641,,949,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Bihar,All IPC,194698,,3546,,,114032,,1909,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Chandigarh,All IPC,2583,,513,,,2931,,368,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Chhattisgarh,All IPC,65216,,23042,,,93751,,14964,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,D&N Haveli and Daman & Diu,All IPC,441,,210,,,964,,28,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Delhi,All IPC,249192,,24088,,,107691,,21897,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Goa,All IPC,3393,,800,,,4486,,203,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Gujarat,All IPC,381849,,34044,,,436717,,14522,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Haryana,All IPC,103276,,8215,,,89261,,5388,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Himachal Pradesh,All IPC,14803,,2439,,,12921,,1062,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Jammu & Kashmir,All IPC,25233,,6236,,,33146,,5247,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Jharkhand,All IPC,51033,,13328,,,49010,,6834,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Karnataka,All IPC,106350,,40514,,,131913,,24176,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Kerala,All IPC,149099,,100133,,,163606,,82896,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Ladakh,All IPC,387,,283,,,471,,363,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Lakshadweep,All IPC,107,,0,,,62,,0,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Madhya Pradesh,All IPC,283881,,75271,,,252480,,55137,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Maharashtra,All IPC,394017,,55370,,,309940,,39059,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Manipur,All IPC,2349,,55,,,1461,,44,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Meghalaya,All IPC,2871,,792,,,1360,,208,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Mizoram,All IPC,1787,,973,,,1540,,1109,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Nagaland,All IPC,1022,,244,,,989,,270,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Odisha,All IPC,108533,,8164,,,47089,,1053,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Puducherry,All IPC,6725,,2302,,,8246,,926,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Punjab,All IPC,49870,,5901,,,67274,,5035,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Rajasthan,All IPC,193279,,53501,,,167264,,46616,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Sikkim,All IPC,504,,88,,,573,,10,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Tamil Nadu,All IPC,891700,,74617,,,1345778,,66194,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Telangana,All IPC,135885,,34417,,,94450,,28254,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Tripura,All IPC,4010,,608,,,2604,,308,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Uttar Pradesh,All IPC,355110,,110677,,,454485,,130454,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,Uttarakhand,All IPC,13812,,1289,,,10106,,640,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2020,West Bengal,All IPC,158060,,13689,,,155120,,2328,https://sansad.in/getFile/loksabhaquestions/annex/178/AU5492.pdf?source=pqals
+2021,A&N Islands,All IPC,386,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Andhra Pradesh,All IPC,179611,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Arunachal Pradesh,All IPC,2626,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Assam,All IPC,119883,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Bihar,All IPC,186006,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Chandigarh,All IPC,2401,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Chhattisgarh,All IPC,70519,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,D&N Haveli and Daman & Diu,All IPC,490,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Delhi,All IPC,291904,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Goa,All IPC,2099,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Gujarat,All IPC,273056,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Haryana,All IPC,112720,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Himachal Pradesh,All IPC,13041,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Jammu & Kashmir,All IPC,27447,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Jharkhand,All IPC,47684,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Karnataka,All IPC,115728,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Kerala,All IPC,142643,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Ladakh,All IPC,519,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Lakshadweep,All IPC,89,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Madhya Pradesh,All IPC,304066,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Maharashtra,All IPC,367218,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Manipur,All IPC,2484,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Meghalaya,All IPC,2672,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Mizoram,All IPC,2467,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Nagaland,All IPC,1033,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Odisha,All IPC,124956,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Puducherry,All IPC,3851,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Punjab,All IPC,46454,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Rajasthan,All IPC,214552,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Sikkim,All IPC,532,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Tamil Nadu,All IPC,322852,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Telangana,All IPC,146131,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Tripura,All IPC,4133,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Uttar Pradesh,All IPC,357905,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,Uttarakhand,All IPC,15704,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2021,West Bengal,All IPC,157498,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,A&N Islands,All IPC,460,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Andhra Pradesh,All IPC,158547,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Arunachal Pradesh,All IPC,2308,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Assam,All IPC,59315,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Bihar,All IPC,211079,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Chandigarh,All IPC,2941,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Chhattisgarh,All IPC,73822,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,D&N Haveli and Daman & Diu,All IPC,1184,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Delhi,All IPC,300429,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Goa,All IPC,2711,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Gujarat,All IPC,134600,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Haryana,All IPC,125435,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Himachal Pradesh,All IPC,13231,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Jammu & Kashmir,All IPC,25915,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Jharkhand,All IPC,48726,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Karnataka,All IPC,129461,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Kerala,All IPC,235858,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Ladakh,All IPC,439,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Lakshadweep,All IPC,64,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Madhya Pradesh,All IPC,298578,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Maharashtra,All IPC,374038,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Manipur,All IPC,3029,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Meghalaya,All IPC,2914,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Mizoram,All IPC,3587,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Nagaland,All IPC,1008,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Odisha,All IPC,143414,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Puducherry,All IPC,3237,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Punjab,All IPC,43738,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Rajasthan,All IPC,236090,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Sikkim,All IPC,549,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Tamil Nadu,All IPC,193913,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Telangana,All IPC,151849,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Tripura,All IPC,3653,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Uttar Pradesh,All IPC,401787,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,Uttarakhand,All IPC,16967,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars
+2022,West Bengal,All IPC,156503,,,,,,,,https://sansad.in/getFile/annex/267/AU2145_prP1C2.pdf?source=pqars

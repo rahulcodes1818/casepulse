@@ -134,3 +134,40 @@ WHERE CrimeHead = 'Cyber Crime' AND State <> 'All India'
 GROUP BY State
 HAVING registered_2014 IS NOT NULL AND registered_2022 IS NOT NULL
 ORDER BY registered_2022 DESC;
+
+-- 19. TOP 10 STATES BY CRIME (Rahul's Top-10 section): one crime, one year
+-- Example: Murder 2024. Change CrimeHead to 'Dacoity', 'Rape',
+-- 'Attempt to Murder', 'Theft' etc. and Year as needed.
+SELECT State, Registered,
+       ROUND(Registered * 100.0 / SUM(Registered) OVER (), 1) AS share_of_india_pct,
+       RANK() OVER (ORDER BY Registered DESC) AS india_rank
+FROM casepulse_cases
+WHERE Year = 2024 AND CrimeHead = 'Murder' AND State <> 'All India'
+ORDER BY Registered DESC
+LIMIT 10;
+
+-- 20. Top 10 for EVERY crime head in one query (window PARTITION BY crime)
+SELECT CrimeHead, State, Registered, share_of_india_pct, india_rank
+FROM (
+  SELECT CrimeHead, State, Registered,
+         ROUND(Registered * 100.0 / SUM(Registered) OVER (PARTITION BY CrimeHead), 1) AS share_of_india_pct,
+         RANK() OVER (PARTITION BY CrimeHead ORDER BY Registered DESC) AS india_rank
+  FROM casepulse_cases
+  WHERE Year = 2024 AND State <> 'All India'
+) ranked
+WHERE india_rank <= 10
+ORDER BY CrimeHead, india_rank;
+
+-- 21. Top 10 by a disposal metric where NCRB publishes it (e.g. Pending, All IPC)
+SELECT State, PendingTrial,
+       RANK() OVER (ORDER BY PendingTrial DESC) AS backlog_rank
+FROM casepulse_cases
+WHERE Year = 2024 AND CrimeHead = 'All IPC' AND PendingTrial IS NOT NULL
+ORDER BY PendingTrial DESC
+LIMIT 10;
+
+-- 22. Latest year (2024, IPC+BNS) Bihar full journey, all crime heads
+SELECT CrimeHead, Registered, Chargesheeted, TrialCompleted, ConvictedCases, PendingTrial
+FROM casepulse_cases
+WHERE Year = 2024 AND State = 'Bihar'
+ORDER BY Registered DESC;

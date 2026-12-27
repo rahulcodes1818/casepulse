@@ -1,0 +1,931 @@
+Year,State,CrimeHead,Registered,Chargesheeted,TrialCompleted,ConvictedCases,PendingTrial,PersonsArrested,PersonsChargesheeted,PersonsConvicted,SourceURL
+2014,A&N Islands,Murder,8,12,,3,,9,14,3,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Andhra Pradesh,Murder,1175,987,,144,,2334,2154,270,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Arunachal Pradesh,Murder,86,72,,7,,182,135,14,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Assam,Murder,1451,841,,219,,3629,1175,300,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Bihar,Murder,3403,2659,,444,,5462,4353,920,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Chandigarh,Murder,24,18,,14,,46,34,26,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Chhattisgarh,Murder,998,1008,,491,,1620,1705,607,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,D&N Haveli,Murder,4,2,,1,,3,3,1,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Daman & Diu,Murder,7,8,,4,,20,16,1,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Delhi,Murder,586,547,,136,,978,788,255,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Goa,Murder,34,24,,15,,46,59,20,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Gujarat,Murder,1124,981,,115,,2491,2521,245,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Haryana,Murder,1106,793,,355,,1930,1826,710,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Himachal Pradesh,Murder,130,82,,21,,203,171,51,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Jammu & Kashmir,Murder,156,98,,24,,278,261,47,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Jharkhand,Murder,1658,1334,,339,,2802,2121,419,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Karnataka,Murder,1636,1488,,137,,3440,3081,340,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Kerala,Murder,367,373,,104,,674,683,184,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Lakshadweep,Murder,0,0,,0,,0,0,0,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Madhya Pradesh,Murder,2274,2047,,1072,,4637,4638,2415,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Maharashtra,Murder,2670,2290,,435,,5766,5464,808,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Manipur,Murder,96,27,,2,,55,29,2,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Meghalaya,Murder,159,80,,2,,196,111,2,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Mizoram,Murder,42,33,,18,,53,42,17,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Nagaland,Murder,58,48,,40,,48,54,39,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Odisha,Murder,1450,1233,,157,,2304,1945,283,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Puducherry,Murder,25,23,,4,,152,134,4,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Punjab,Murder,767,618,,389,,1368,1071,562,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Rajasthan,Murder,1637,1018,,365,,2245,2148,783,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Sikkim,Murder,12,14,,27,,26,20,27,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Tamil Nadu,Murder,1805,1738,,341,,4274,4154,845,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Telangana,Murder,1308,1064,,211,,2408,2046,310,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Tripura,Murder,140,108,,36,,197,220,41,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Uttar Pradesh,Murder,5150,4620,,1725,,14739,12699,4648,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,Uttarakhand,Murder,218,135,,94,,367,348,240,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2014,West Bengal,Murder,2217,2024,,137,,4338,3493,269,https://sansad.in/getFile/loksabhaquestions/annex/6/AU328.pdf?source=pqals
+2015,A&N Islands,Murder,19,12,,5,,19,14,9,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Andhra Pradesh,Murder,1099,1000,,160,,2404,2434,360,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Arunachal Pradesh,Murder,57,52,,2,,78,68,2,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Assam,Murder,1343,1305,,234,,1651,1464,288,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Bihar,Murder,3178,2611,,583,,5015,4010,993,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Chandigarh,Murder,20,25,,10,,38,57,27,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Chhattisgarh,Murder,929,817,,745,,1467,1576,1058,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,D&N Haveli,Murder,10,7,,0,,9,7,0,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Daman & Diu,Murder,4,2,,0,,5,3,0,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Delhi,Murder,570,465,,96,,964,775,161,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Goa,Murder,31,22,,11,,39,32,17,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Gujarat,Murder,1150,961,,89,,2656,2560,193,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Haryana,Murder,1002,710,,329,,1755,1690,660,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Himachal Pradesh,Murder,106,95,,14,,228,234,25,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Jammu & Kashmir,Murder,133,96,,30,,285,270,61,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Jharkhand,Murder,1536,1527,,329,,1673,2028,462,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Karnataka,Murder,1557,1365,,130,,3329,2896,326,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Kerala,Murder,334,350,,93,,733,778,201,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Lakshadweep,Murder,0,0,,0,,0,0,0,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Madhya Pradesh,Murder,2339,2163,,869,,5016,5019,1991,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Maharashtra,Murder,2509,2187,,419,,5494,5217,980,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Manipur,Murder,81,48,,1,,62,48,1,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Meghalaya,Murder,149,51,,3,,140,72,3,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Mizoram,Murder,36,29,,11,,35,37,14,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Nagaland,Murder,51,25,,26,,106,70,28,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Odisha,Murder,1473,1520,,181,,2103,2136,272,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Puducherry,Murder,24,29,,2,,100,111,2,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Punjab,Murder,701,595,,310,,1319,1313,592,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Rajasthan,Murder,1569,1023,,377,,2239,2315,874,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Sikkim,Murder,17,14,,1,,18,17,1,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Tamil Nadu,Murder,1748,1884,,410,,4030,3998,881,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Telangana,Murder,1188,1132,,145,,1758,2180,339,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Tripura,Murder,144,87,,43,,215,142,58,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Uttar Pradesh,Murder,4732,4072,,1779,,13479,11102,4645,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,Uttarakhand,Murder,192,142,,136,,250,252,223,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2015,West Bengal,Murder,2096,2209,,190,,3447,3115,334,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,A&N Islands,Murder,14,9,,5,,23,16,5,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Andhra Pradesh,Murder,1123,992,,150,,2518,1665,200,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Arunachal Pradesh,Murder,46,44,,20,,64,53,20,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Assam,Murder,1149,918,,151,,1443,1114,186,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Bihar,Murder,2581,3188,,544,,3520,4107,947,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Chandigarh,Murder,26,25,,10,,63,61,22,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Chhattisgarh,Murder,957,867,,408,,1501,1522,748,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,D&N Haveli,Murder,5,5,,3,,3,6,5,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Daman & Diu,Murder,4,6,,0,,2,7,0,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Delhi,Murder,528,463,,89,,928,785,123,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Goa,Murder,30,27,,15,,36,44,19,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Gujarat,Murder,1120,989,,98,,2469,2522,182,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Haryana,Murder,1057,799,,198,,1831,1702,444,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Himachal Pradesh,Murder,101,84,,31,,171,182,58,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Jammu & Kashmir,Murder,142,81,,20,,206,177,29,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Jharkhand,Murder,1514,1351,,298,,1780,1517,386,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Karnataka,Murder,1573,1402,,175,,3337,3049,286,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Kerala,Murder,305,327,,67,,695,701,143,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Lakshadweep,Murder,0,0,,0,,0,0,0,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Madhya Pradesh,Murder,2004,1846,,792,,4019,3854,1693,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Maharashtra,Murder,2299,2085,,535,,4899,4925,991,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Manipur,Murder,78,23,,3,,62,31,3,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Meghalaya,Murder,108,126,,29,,85,247,76,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Mizoram,Murder,29,25,,10,,33,26,12,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Nagaland,Murder,36,25,,16,,34,34,18,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Odisha,Murder,1328,1286,,163,,1907,2013,259,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Puducherry,Murder,33,28,,2,,101,66,6,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Punjab,Murder,771,584,,264,,1346,1154,553,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Rajasthan,Murder,1551,1016,,348,,2185,2192,676,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Sikkim,Murder,17,18,,2,,24,18,2,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Tamil Nadu,Murder,1603,1622,,345,,3911,3268,674,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Telangana,Murder,1046,922,,150,,1844,1890,214,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Tripura,Murder,145,119,,28,,199,181,50,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Uttar Pradesh,Murder,4889,4181,,1635,,14397,11198,3809,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,Uttarakhand,Murder,194,146,,95,,265,236,156,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2016,West Bengal,Murder,2044,1909,,185,,3501,3230,337,https://sansad.in/getFile/loksabhaquestions/annex/14/AU4040.pdf?source=pqals
+2017,A&N Islands,Murder,9,,15,,122,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Andhra Pradesh,Murder,1054,,1021,,3701,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Arunachal Pradesh,Murder,79,,11,,1088,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Assam,Murder,1144,,343,,7869,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Bihar,Murder,2803,,1411,,27357,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Chandigarh,Murder,25,,29,,41,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Chhattisgarh,Murder,919,,952,,2818,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,D&N Haveli,Murder,3,,5,,12,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Daman & Diu,Murder,6,,7,,27,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Delhi,Murder,487,,203,,3391,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Goa,Murder,31,,22,,124,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Gujarat,Murder,970,,382,,10174,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Haryana,Murder,1046,,665,,2228,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Himachal Pradesh,Murder,99,,50,,413,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Jammu & Kashmir,Murder,152,,80,,1308,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Jharkhand,Murder,1487,,1138,,5305,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Karnataka,Murder,1384,,976,,7759,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Kerala,Murder,305,,286,,2990,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Lakshadweep,Murder,0,,0,,0,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Madhya Pradesh,Murder,1908,,1858,,7157,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Maharashtra,Murder,2103,,1423,,27107,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Manipur,Murder,63,,5,,411,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Meghalaya,Murder,87,,41,,1704,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Mizoram,Murder,21,,17,,22,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Nagaland,Murder,36,,15,,60,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Odisha,Murder,1267,,577,,9833,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Puducherry,Murder,25,,21,,100,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Punjab,Murder,659,,474,,1013,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Rajasthan,Murder,1473,,912,,6472,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Sikkim,Murder,13,,8,,16,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Tamil Nadu,Murder,1560,,1290,,7970,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Telangana,Murder,805,,825,,3677,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Tripura,Murder,124,,70,,653,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Uttar Pradesh,Murder,4324,,3539,,33485,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Uttarakhand,Murder,181,,87,,643,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,West Bengal,Murder,2001,,609,,18946,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,A&N Islands,Murder,11,,1,,132,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Andhra Pradesh,Murder,935,,1085,,3601,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Arunachal Pradesh,Murder,62,,29,,1102,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Assam,Murder,1241,,1199,,7875,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Bihar,Murder,2934,,938,,28902,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Chandigarh,Murder,20,,16,,42,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Chhattisgarh,Murder,917,,925,,2719,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,D&N Haveli,Murder,7,,2,,15,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Daman & Diu,Murder,5,,5,,27,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Delhi,Murder,513,,167,,3697,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Goa,Murder,29,,17,,130,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Gujarat,Murder,1072,,365,,10769,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Haryana,Murder,1104,,626,,2364,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Himachal Pradesh,Murder,99,,42,,459,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Jammu & Kashmir,Murder,181,,96,,1296,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Jharkhand,Murder,1712,,807,,5889,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Karnataka,Murder,1334,,929,,8018,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Kerala,Murder,292,,246,,2843,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Lakshadweep,Murder,1,,0,,0,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Madhya Pradesh,Murder,1879,,1642,,7247,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Maharashtra,Murder,2199,,1354,,27690,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Manipur,Murder,52,,6,,438,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Meghalaya,Murder,95,,17,,1707,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Mizoram,Murder,27,,6,,38,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Nagaland,Murder,31,,16,,64,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Odisha,Murder,1378,,627,,10390,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Puducherry,Murder,29,,23,,103,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Punjab,Murder,684,,534,,1048,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Rajasthan,Murder,1508,,608,,6787,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Sikkim,Murder,12,,4,,20,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Tamil Nadu,Murder,1569,,1184,,8301,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Telangana,Murder,786,,646,,3671,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Tripura,Murder,137,,62,,687,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Uttar Pradesh,Murder,4018,,3272,,33805,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Uttarakhand,Murder,211,,45,,771,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,West Bengal,Murder,1933,,624,,20118,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,A&N Islands,Murder,13,,10,,133,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Andhra Pradesh,Murder,870,,809,,3469,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Arunachal Pradesh,Murder,60,,12,,1127,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Assam,Murder,1235,,577,,8156,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Bihar,Murder,3138,,1118,,29959,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Chandigarh,Murder,26,,12,,49,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Chhattisgarh,Murder,913,,531,,3004,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,D&N Haveli,Murder,7,,4,,14,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Daman & Diu,Murder,6,,3,,30,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Delhi,Murder,521,,115,,4093,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Goa,Murder,33,,14,,144,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Gujarat,Murder,993,,504,,11139,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Haryana,Murder,1137,,588,,2527,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Himachal Pradesh,Murder,70,,40,,471,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Jammu & Kashmir,Murder,119,,79,,1257,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Jharkhand,Murder,1626,,925,,6162,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Karnataka,Murder,1314,,836,,8069,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Kerala,Murder,323,,169,,2973,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Lakshadweep,Murder,0,,0,,0,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Madhya Pradesh,Murder,1795,,1875,,7034,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Maharashtra,Murder,2142,,1397,,28226,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Manipur,Murder,56,,15,,457,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Meghalaya,Murder,68,,303,,1548,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Mizoram,Murder,22,,22,,37,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Nagaland,Murder,25,,4,,75,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Odisha,Murder,1356,,310,,11303,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Puducherry,Murder,29,,56,,68,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Punjab,Murder,679,,442,,1160,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Rajasthan,Murder,1659,,615,,7126,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Sikkim,Murder,17,,4,,32,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Tamil Nadu,Murder,1745,,1240,,8577,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Telangana,Murder,839,,744,,3583,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Tripura,Murder,144,,103,,678,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Uttar Pradesh,Murder,3806,,2448,,34056,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Uttarakhand,Murder,199,,70,,831,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,West Bengal,Murder,1933,,624,,20118,,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2020,A&N Islands,Murder,5,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Andhra Pradesh,Murder,853,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Arunachal Pradesh,Murder,45,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Assam,Murder,1131,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Bihar,Murder,3150,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Chandigarh,Murder,22,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Chhattisgarh,Murder,972,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,D&N Haveli and Daman & Diu,Murder,13,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Delhi,Murder,472,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Goa,Murder,34,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Gujarat,Murder,982,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Haryana,Murder,1143,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Himachal Pradesh,Murder,91,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Jammu & Kashmir,Murder,149,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Jharkhand,Murder,1592,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Karnataka,Murder,1331,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Kerala,Murder,306,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Ladakh,Murder,0,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Lakshadweep,Murder,0,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Madhya Pradesh,Murder,2101,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Maharashtra,Murder,2163,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Manipur,Murder,46,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Meghalaya,Murder,79,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Mizoram,Murder,28,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Nagaland,Murder,25,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Odisha,Murder,1470,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Puducherry,Murder,39,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Punjab,Murder,757,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Rajasthan,Murder,1719,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Sikkim,Murder,11,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Tamil Nadu,Murder,1661,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Telangana,Murder,802,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Tripura,Murder,114,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Uttar Pradesh,Murder,3779,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,Uttarakhand,Murder,160,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2020,West Bengal,Murder,1948,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,A&N Islands,Murder,16,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Andhra Pradesh,Murder,956,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Arunachal Pradesh,Murder,49,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Assam,Murder,1192,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Bihar,Murder,2799,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Chandigarh,Murder,17,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Chhattisgarh,Murder,1007,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,D&N Haveli and Daman & Diu,Murder,14,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Delhi,Murder,459,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Goa,Murder,26,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Gujarat,Murder,1010,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Haryana,Murder,1112,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Himachal Pradesh,Murder,86,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Jammu & Kashmir,Murder,136,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Jharkhand,Murder,1573,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Karnataka,Murder,1357,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Kerala,Murder,337,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Ladakh,Murder,5,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Lakshadweep,Murder,1,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Madhya Pradesh,Murder,2034,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Maharashtra,Murder,2330,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Manipur,Murder,46,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Meghalaya,Murder,80,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Mizoram,Murder,24,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Nagaland,Murder,27,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Odisha,Murder,1394,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Puducherry,Murder,19,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Punjab,Murder,723,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Rajasthan,Murder,1786,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Sikkim,Murder,14,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Tamil Nadu,Murder,1686,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Telangana,Murder,1026,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Tripura,Murder,122,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Uttar Pradesh,Murder,3717,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,Uttarakhand,Murder,208,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2021,West Bengal,Murder,1884,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,A&N Islands,Murder,7,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Andhra Pradesh,Murder,925,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Arunachal Pradesh,Murder,56,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Assam,Murder,1072,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Bihar,Murder,2930,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Chandigarh,Murder,18,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Chhattisgarh,Murder,1013,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,D&N Haveli and Daman & Diu,Murder,16,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Delhi,Murder,509,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Goa,Murder,44,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Gujarat,Murder,959,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Haryana,Murder,1020,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Himachal Pradesh,Murder,85,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Jammu & Kashmir,Murder,99,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Jharkhand,Murder,1550,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Karnataka,Murder,1404,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Kerala,Murder,334,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Ladakh,Murder,5,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Lakshadweep,Murder,0,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Madhya Pradesh,Murder,1978,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Maharashtra,Murder,2295,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Manipur,Murder,47,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Meghalaya,Murder,72,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Mizoram,Murder,31,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Nagaland,Murder,21,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Odisha,Murder,1379,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Puducherry,Murder,30,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Punjab,Murder,670,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Rajasthan,Murder,1834,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Sikkim,Murder,9,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Tamil Nadu,Murder,1690,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Telangana,Murder,937,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Tripura,Murder,109,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Uttar Pradesh,Murder,3491,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,Uttarakhand,Murder,187,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2022,West Bengal,Murder,1696,,,,,,,,https://sansad.in/getFile/loksabhaquestions/annex/184/AU1954_6KKC9J.pdf?source=pqals
+2014,A&N Islands,Rape,32,30,23,3,,37,39,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Andhra Pradesh,Rape,961,650,469,59,,1237,989,70,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Arunachal Pradesh,Rape,83,74,7,3,,93,86,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Assam,Rape,1980,1368,829,170,,3673,1529,176,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Bihar,Rape,1127,848,432,116,,1226,987,132,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Chandigarh,Rape,59,47,37,12,,66,62,16,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Chhattisgarh,Rape,1436,1429,1225,304,,1708,1847,342,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,D&N Haveli and Daman & Diu,Rape,7,11,6,1,,8,11,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Delhi,Rape,2096,1836,774,267,,2105,2047,436,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Goa,Rape,95,73,14,4,,105,91,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Gujarat,Rape,841,762,281,30,,1204,1202,35,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Haryana,Rape,1174,932,791,205,,1456,1369,257,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Himachal Pradesh,Rape,283,207,106,36,,329,267,47,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Jammu & Kashmir,Rape,331,225,272,18,,346,339,19,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Jharkhand,Rape,1050,1015,663,245,,1583,1620,262,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Karnataka,Rape,1324,1190,415,72,,1950,1720,108,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Kerala,Rape,1347,1155,401,103,,1442,1332,116,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Lakshadweep,Rape,1,1,0,0,,1,3,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Madhya Pradesh,Rape,5076,4960,3794,1231,,6719,6719,1830,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Maharashtra,Rape,3438,3024,1058,202,,4567,4141,254,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Manipur,Rape,75,41,7,3,,75,41,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Meghalaya,Rape,118,139,18,12,,162,144,12,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Mizoram,Rape,120,106,54,41,,143,124,44,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Nagaland,Rape,30,26,18,14,,42,33,22,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Odisha,Rape,1978,1661,761,141,,2192,2005,151,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Puducherry,Rape,10,7,2,0,,15,8,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Punjab,Rape,981,797,743,276,,1248,1052,349,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Rajasthan,Rape,3759,2079,957,362,,2848,2776,524,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Sikkim,Rape,47,43,39,22,,107,103,22,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Tamil Nadu,Rape,455,574,577,157,,764,900,233,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Telangana,Rape,979,841,414,49,,1247,1057,67,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Tripura,Rape,239,191,99,30,,258,415,46,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Uttar Pradesh,Rape,3467,2850,1183,594,,6329,4860,843,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,Uttarakhand,Rape,270,195,134,54,,296,271,84,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,West Bengal,Rape,1466,1453,1046,108,,2602,1715,125,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,A&N Islands,Rape,36,28,15,1,,32,28,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Andhra Pradesh,Rape,1027,846,510,82,,1341,1140,108,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Arunachal Pradesh,Rape,71,66,1,0,,105,79,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Assam,Rape,1733,1405,834,163,,1700,1402,161,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Bihar,Rape,1041,904,434,169,,1183,1096,181,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Chandigarh,Rape,72,66,36,15,,92,85,24,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Chhattisgarh,Rape,1560,1481,1569,757,,1787,1814,862,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,D&N Haveli and Daman & Diu,Rape,13,5,4,2,,12,5,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Delhi,Rape,2199,1740,723,215,,2177,2075,253,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Goa,Rape,86,74,57,15,,93,89,18,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Gujarat,Rape,503,501,208,21,,812,815,24,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Haryana,Rape,1070,770,752,186,,1146,1152,286,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Himachal Pradesh,Rape,244,222,113,23,,299,315,43,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Jammu & Kashmir,Rape,296,203,227,16,,329,314,21,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Jharkhand,Rape,1053,925,748,172,,1233,1028,219,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Karnataka,Rape,589,649,448,72,,1115,1120,86,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Kerala,Rape,1256,1185,413,122,,1422,1462,131,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Lakshadweep,Rape,0,0,0,0,,0,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Madhya Pradesh,Rape,4391,4318,3244,805,,6250,6337,1167,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Maharashtra,Rape,4144,3456,1379,292,,5188,4552,393,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Manipur,Rape,46,32,8,3,,33,32,5,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Meghalaya,Rape,93,78,22,8,,104,84,8,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Mizoram,Rape,58,96,85,60,,68,106,77,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Nagaland,Rape,35,29,11,8,,35,40,12,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Odisha,Rape,2251,2183,922,161,,2681,2543,200,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Puducherry,Rape,3,4,0,0,,10,4,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Punjab,Rape,886,717,751,257,,991,960,335,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Rajasthan,Rape,3644,2006,1242,433,,2766,2806,574,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Sikkim,Rape,5,12,9,4,,7,14,6,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Tamil Nadu,Rape,421,375,570,143,,529,558,169,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Telangana,Rape,1105,1019,545,56,,1278,1230,74,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Tripura,Rape,213,185,102,33,,220,205,39,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Uttar Pradesh,Rape,3025,2347,1599,910,,5369,3726,1331,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,Uttarakhand,Rape,283,217,327,196,,282,288,247,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2015,West Bengal,Rape,1199,1857,856,114,,1347,1990,128,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,A&N Islands,Rape,30,23,7,0,,36,27,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Andhra Pradesh,Rape,994,937,631,79,,1186,1131,107,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Arunachal Pradesh,Rape,92,63,24,14,,102,77,14,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Assam,Rape,1779,1276,636,103,,1976,1359,104,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Bihar,Rape,1008,1157,390,146,,997,1216,174,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Chandigarh,Rape,68,57,53,17,,82,78,19,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Chhattisgarh,Rape,1626,1608,1518,453,,1992,1927,565,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,D&N Haveli and Daman & Diu,Rape,26,26,15,2,,26,25,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Delhi,Rape,2155,2109,586,156,,2444,2162,178,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Goa,Rape,61,57,61,11,,68,61,11,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Gujarat,Rape,982,874,213,26,,1369,1278,27,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Haryana,Rape,1187,827,600,123,,1334,1224,175,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Himachal Pradesh,Rape,252,223,162,42,,329,311,53,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Jammu & Kashmir,Rape,256,185,183,9,,343,268,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Jharkhand,Rape,1109,878,565,187,,1270,961,204,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Karnataka,Rape,1655,1311,695,91,,1929,1638,105,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Kerala,Rape,1656,1558,380,81,,1968,1754,99,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Lakshadweep,Rape,5,2,0,0,,5,3,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Madhya Pradesh,Rape,4882,4771,3742,990,,6692,6530,1399,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Maharashtra,Rape,4189,3825,1604,317,,5153,4960,430,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Manipur,Rape,55,51,6,2,,39,51,5,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Meghalaya,Rape,190,168,85,64,,179,282,103,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Mizoram,Rape,23,27,26,21,,28,32,23,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Nagaland,Rape,26,28,20,8,,25,31,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Odisha,Rape,1983,1996,843,142,,2235,2293,206,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Puducherry,Rape,6,4,2,1,,5,4,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Punjab,Rape,838,654,565,174,,928,857,219,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Rajasthan,Rape,3656,2084,1055,345,,2822,2831,535,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Sikkim,Rape,92,64,11,5,,100,72,5,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Tamil Nadu,Rape,319,386,480,91,,544,556,113,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Telangana,Rape,1278,942,589,80,,1566,1175,93,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Tripura,Rape,207,168,102,36,,235,192,38,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Uttar Pradesh,Rape,4816,3708,1552,747,,8188,5462,1057,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,Uttarakhand,Rape,336,263,114,61,,334,312,78,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2016,West Bengal,Rape,1110,1318,1037,115,,2268,2385,128,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2017,A&N Islands,Rape,13,12,8,0,136,14,14,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Andhra Pradesh,Rape,988,908,834,78,2507,1550,1252,149,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Arunachal Pradesh,Rape,59,48,4,1,778,83,74,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Assam,Rape,1772,1214,468,73,8574,2515,2009,76,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Bihar,Rape,605,648,262,112,5296,1738,791,134,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Chandigarh,Rape,65,65,75,28,65,81,81,46,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Chhattisgarh,Rape,1908,1865,1456,490,3458,2201,2156,618,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,D&N Haveli and Daman & Diu,Rape,8,14,15,3,40,9,12,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Delhi,Rape,1229,1306,637,202,7193,1933,1503,234,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Goa,Rape,76,88,56,10,266,91,91,15,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Gujarat,Rape,477,478,207,22,4238,754,732,37,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Haryana,Rape,1099,693,633,165,1393,987,886,203,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Himachal Pradesh,Rape,249,197,129,28,832,280,237,29,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Jammu & Kashmir,Rape,296,185,181,16,786,311,308,23,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Jharkhand,Rape,914,763,583,422,2990,1323,851,426,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Karnataka,Rape,546,548,476,63,3022,921,881,71,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Kerala,Rape,2003,1868,532,150,7985,2488,2107,159,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Lakshadweep,Rape,0,0,0,0,4,0,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Madhya Pradesh,Rape,5562,5613,4070,1409,13254,7643,7611,1694,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Maharashtra,Rape,1933,1861,953,138,13750,2990,2208,195,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Manipur,Rape,40,26,8,6,200,40,28,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Meghalaya,Rape,119,75,29,9,623,134,119,11,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Mizoram,Rape,25,24,12,8,74,31,31,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Nagaland,Rape,10,16,18,15,47,25,17,16,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Odisha,Rape,2070,2117,937,154,10620,2477,2454,181,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Puducherry,Rape,7,10,0,0,37,9,6,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Punjab,Rape,530,368,352,110,605,623,535,129,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Rajasthan,Rape,3305,1836,1645,661,7597,2471,2430,810,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Sikkim,Rape,17,23,17,8,27,30,29,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Tamil Nadu,Rape,283,321,471,60,1974,531,469,101,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Telangana,Rape,552,464,411,44,1914,879,632,46,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Tripura,Rape,95,92,60,16,417,131,112,19,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Uttar Pradesh,Rape,4246,3436,1712,1170,11815,5718,5635,1341,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,Uttarakhand,Rape,374,305,140,79,497,402,408,87,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2017,West Bengal,Rape,1084,1263,708,72,14854,1784,1825,75,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,A&N Islands,Rape,30,37,5,2,168,41,44,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Andhra Pradesh,Rape,971,898,589,66,2796,1666,1425,113,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Arunachal Pradesh,Rape,67,52,7,3,823,75,60,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Assam,Rape,1648,1283,898,45,8884,1874,1334,47,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Bihar,Rape,651,721,159,89,5858,1130,1062,123,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Chandigarh,Rape,86,52,45,24,72,70,69,39,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Chhattisgarh,Rape,2091,1959,1274,412,4143,2422,2292,463,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,D&N Haveli and Daman & Diu,Rape,10,6,12,3,34,13,7,6,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Delhi,Rape,1215,1654,552,159,8279,1960,1879,178,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Goa,Rape,61,73,47,3,292,67,98,7,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Gujarat,Rape,553,508,134,18,4607,803,793,20,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Haryana,Rape,1296,769,685,148,1477,1080,1007,182,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Himachal Pradesh,Rape,344,309,97,27,1038,434,424,31,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Jammu & Kashmir,Rape,320,209,187,23,804,347,332,29,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Jharkhand,Rape,1090,823,376,127,3429,999,902,129,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Karnataka,Rape,492,481,420,78,3075,685,675,84,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Kerala,Rape,1945,1657,733,158,8871,2214,1957,218,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Lakshadweep,Rape,2,0,0,0,4,2,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Madhya Pradesh,Rape,5433,5353,3821,1016,14721,7074,7018,1235,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Maharashtra,Rape,2142,1858,1052,183,14511,3267,2386,217,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Manipur,Rape,52,26,10,4,213,58,34,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Meghalaya,Rape,87,50,33,8,639,94,50,8,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Mizoram,Rape,50,44,3,3,115,51,44,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Nagaland,Rape,10,9,10,9,46,13,10,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Odisha,Rape,918,1239,1036,143,10823,1403,1452,149,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Puducherry,Rape,0,0,0,0,37,0,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Punjab,Rape,831,670,603,161,671,876,847,204,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Rajasthan,Rape,4335,2374,1285,521,8650,3131,3134,691,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Sikkim,Rape,16,14,14,5,27,15,15,8,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Tamil Nadu,Rape,331,319,438,60,1844,501,412,85,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Telangana,Rape,606,461,224,22,2141,1201,810,22,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Tripura,Rape,97,99,66,9,434,134,138,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Uttar Pradesh,Rape,3946,3252,1925,1064,13128,5748,5232,1517,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,Uttarakhand,Rape,561,352,76,35,773,521,505,41,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2018,West Bengal,Rape,1069,858,497,80,15215,1148,1066,92,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,A&N Islands,Rape,13,12,21,4,158,13,13,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Andhra Pradesh,Rape,1086,691,686,71,2794,1597,1237,88,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Arunachal Pradesh,Rape,63,42,4,2,861,78,46,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Assam,Rape,1773,1468,519,48,9833,2504,1637,49,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Bihar,Rape,730,539,206,62,6191,897,770,83,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Chandigarh,Rape,112,87,36,15,123,124,98,16,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Chhattisgarh,Rape,1036,1051,1263,429,3926,1228,1227,539,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,D&N Haveli and Daman & Diu,Rape,4,7,6,0,35,12,11,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Delhi,Rape,1253,1293,698,163,8869,1621,1587,173,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Goa,Rape,72,72,37,1,326,89,87,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Gujarat,Rape,528,485,139,26,4950,753,744,31,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Haryana,Rape,1480,843,708,102,1611,1127,1089,128,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Himachal Pradesh,Rape,359,323,144,46,1213,436,404,58,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Jammu & Kashmir,Rape,223,164,193,15,937,234,239,19,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Jharkhand,Rape,1416,929,611,369,3736,939,1042,388,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Karnataka,Rape,505,416,288,31,3092,670,613,35,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Kerala,Rape,2023,1675,641,124,9790,2441,1873,125,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Lakshadweep,Rape,0,0,0,0,4,0,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Madhya Pradesh,Rape,2485,2424,3417,754,13662,3260,3238,1020,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Maharashtra,Rape,2299,1994,1056,159,15386,3070,2515,180,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Manipur,Rape,36,21,17,8,217,38,27,8,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Meghalaya,Rape,102,71,148,45,561,105,77,45,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Mizoram,Rape,42,40,21,19,134,47,42,21,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Nagaland,Rape,8,7,4,2,49,17,13,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Odisha,Rape,1382,1180,753,120,11250,1567,1589,122,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Puducherry,Rape,10,7,0,0,18,14,14,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Punjab,Rape,1002,809,691,194,788,1110,1083,259,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Rajasthan,Rape,5997,3323,1551,767,10403,4507,4349,987,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Sikkim,Rape,11,11,6,2,32,12,12,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Tamil Nadu,Rape,362,277,372,62,1738,479,386,77,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Telangana,Rape,873,692,393,31,2417,1112,906,42,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Tripura,Rape,88,83,81,21,426,135,112,21,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Uttar Pradesh,Rape,3065,2509,1301,746,13874,4192,3745,1037,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,Uttarakhand,Rape,526,445,193,122,1013,532,522,144,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2019,West Bengal,Rape,1068,948,707,67,15215,1207,1338,79,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps;https://sansad.in/getFile/lsapps/loksabhaquestions/annex/175/AU1358.pdf?source=lsapps
+2020,A&N Islands,Rape,2,3,9,0,,3,4,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Andhra Pradesh,Rape,1095,1134,402,36,,1898,1625,40,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Arunachal Pradesh,Rape,60,63,1,0,,77,77,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Assam,Rape,1657,1195,462,14,,2174,1222,14,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Bihar,Rape,806,697,67,41,,711,750,47,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Chandigarh,Rape,60,67,18,7,,66,85,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Chhattisgarh,Rape,1210,1221,313,124,,1554,1461,148,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,D&N Haveli and Daman & Diu,Rape,4,4,1,0,,3,4,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Delhi,Rape,997,973,182,86,,1367,1214,94,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Goa,Rape,60,58,21,4,,66,66,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Gujarat,Rape,486,464,62,6,,683,673,8,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Haryana,Rape,1373,784,145,31,,1063,1029,38,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Himachal Pradesh,Rape,331,317,85,29,,470,480,36,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Jammu & Kashmir,Rape,243,154,107,8,,242,233,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Jharkhand,Rape,1321,966,371,217,,1020,1060,220,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Karnataka,Rape,504,436,341,23,,691,611,29,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Kerala,Rape,637,1362,1307,824,,1399,2180,828,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Ladakh,Rape,2,1,2,0,,1,1,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Lakshadweep,Rape,3,0,0,0,,3,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Madhya Pradesh,Rape,2339,2311,1087,367,,3092,3075,402,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Maharashtra,Rape,2061,1935,418,88,,2975,2524,111,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Manipur,Rape,32,18,5,1,,37,20,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Meghalaya,Rape,67,36,28,9,,56,37,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Mizoram,Rape,33,32,13,10,,36,33,11,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Nagaland,Rape,4,3,7,6,,9,3,6,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Odisha,Rape,1211,1167,201,33,,1298,1475,33,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Puducherry,Rape,8,10,10,5,,10,10,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Punjab,Rape,502,445,206,57,,656,569,79,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Rajasthan,Rape,5310,2949,1512,686,,3834,3753,821,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Sikkim,Rape,12,10,3,0,,14,11,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Tamil Nadu,Rape,389,324,139,29,,513,404,43,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Telangana,Rape,764,837,272,32,,1210,1030,46,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Tripura,Rape,79,67,29,4,,105,92,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Uttar Pradesh,Rape,2769,2249,1375,975,,3735,3236,1308,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,Uttarakhand,Rape,487,418,119,50,,488,481,50,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2020,West Bengal,Rape,1128,983,393,12,,1051,1242,14,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,A&N Islands,Rape,15,14,17,0,,14,18,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Andhra Pradesh,Rape,1188,1320,305,27,,1929,1882,34,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Arunachal Pradesh,Rape,83,69,23,12,,89,75,13,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Assam,Rape,1733,1175,348,22,,2317,1622,31,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Bihar,Rape,786,684,127,80,,833,814,91,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Chandigarh,Rape,74,78,21,8,,72,85,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Chhattisgarh,Rape,1093,1090,482,155,,1302,1280,184,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,D&N Haveli and Daman & Diu,Rape,3,4,3,0,,5,4,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Delhi,Rape,1250,1206,189,62,,1749,1562,70,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Goa,Rape,72,62,27,1,,78,86,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Gujarat,Rape,589,550,117,14,,771,768,14,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Haryana,Rape,1716,909,443,72,,1178,1159,87,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Himachal Pradesh,Rape,358,327,114,42,,460,456,49,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Jammu & Kashmir,Rape,315,216,111,15,,313,312,17,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Jharkhand,Rape,1425,1036,250,139,,1180,1146,159,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Karnataka,Rape,555,550,367,43,,894,836,50,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Kerala,Rape,771,955,784,137,,1106,1068,150,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Ladakh,Rape,2,1,1,0,,2,1,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Lakshadweep,Rape,0,2,0,0,,2,2,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Madhya Pradesh,Rape,2947,2903,2585,610,,3824,3767,860,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Maharashtra,Rape,2496,2364,695,98,,3938,3125,107,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Manipur,Rape,26,18,10,0,,24,18,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Meghalaya,Rape,75,61,26,10,,76,62,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Mizoram,Rape,26,27,8,6,,29,29,6,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Nagaland,Rape,4,3,1,0,,3,3,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Odisha,Rape,1456,1401,503,51,,1625,1643,53,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Puducherry,Rape,2,2,0,0,,2,2,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Punjab,Rape,464,427,355,75,,557,557,113,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Rajasthan,Rape,6337,3676,1519,727,,4848,4834,888,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Sikkim,Rape,8,6,5,4,,8,7,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Tamil Nadu,Rape,422,327,237,39,,603,425,43,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Telangana,Rape,823,885,427,56,,1120,1029,69,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Tripura,Rape,61,66,19,6,,69,74,6,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Uttar Pradesh,Rape,2845,2219,1228,735,,3629,3109,968,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,Uttarakhand,Rape,534,423,212,106,,501,495,118,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2021,West Bengal,Rape,1123,1108,224,16,,1091,1351,22,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,A&N Islands,Rape,12,12,18,3,,12,15,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Andhra Pradesh,Rape,621,585,561,27,,1138,1013,37,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Arunachal Pradesh,Rape,74,75,26,16,,89,86,16,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Assam,Rape,1113,1354,710,64,,2142,1420,68,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Bihar,Rape,881,915,251,162,,1258,1042,193,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Chandigarh,Rape,78,76,70,30,,104,102,32,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Chhattisgarh,Rape,1246,1291,886,458,,1532,1503,577,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,D&N Haveli and Daman & Diu,Rape,9,9,11,3,,10,9,5,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Delhi,Rape,1212,1236,362,87,,1776,1558,108,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Goa,Rape,73,72,37,9,,77,79,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Gujarat,Rape,610,565,256,15,,811,805,24,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Haryana,Rape,1787,892,661,60,,1135,1092,75,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Himachal Pradesh,Rape,359,334,195,73,,415,396,84,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Jammu & Kashmir,Rape,287,180,170,11,,271,258,15,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Jharkhand,Rape,1298,1246,751,276,,1296,1341,296,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Karnataka,Rape,595,479,406,34,,808,719,51,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Kerala,Rape,814,920,1322,106,,1068,1073,196,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Ladakh,Rape,5,5,1,0,,5,5,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Lakshadweep,Rape,4,3,0,0,,0,3,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Madhya Pradesh,Rape,3029,3044,3462,875,,3901,3826,1055,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Maharashtra,Rape,2904,2608,1319,166,,3940,3239,197,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Manipur,Rape,42,14,10,4,,34,15,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Meghalaya,Rape,75,77,58,16,,61,81,16,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Mizoram,Rape,14,14,12,8,,18,18,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Nagaland,Rape,7,7,2,0,,7,7,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Odisha,Rape,1464,1449,1672,200,,1440,1683,202,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Puducherry,Rape,9,12,3,0,,15,15,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Punjab,Rape,517,358,381,95,,592,485,125,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Rajasthan,Rape,5399,2695,1519,783,,3426,3492,913,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Sikkim,Rape,13,17,29,7,,19,18,8,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Tamil Nadu,Rape,421,394,279,55,,655,567,61,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Telangana,Rape,814,946,530,45,,1467,1366,46,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Tripura,Rape,62,55,37,7,,75,83,9,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Uttar Pradesh,Rape,3690,2824,1935,1280,,4468,4028,1499,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,Uttarakhand,Rape,867,754,197,70,,818,820,71,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2022,West Bengal,Rape,1111,991,378,22,,1172,1488,33,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1715/AU1280.pdf?source=lsapps
+2014,A&N Islands,Kidnapping,22,8,,0,,20,15,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Andhra Pradesh,Kidnapping,1066,734,,19,,1498,1402,34,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Arunachal Pradesh,Kidnapping,146,62,,1,,161,117,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Assam,Kidnapping,4823,1768,,170,,7936,1988,187,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Bihar,Kidnapping,6570,3319,,172,,7954,6013,348,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Chandigarh,Kidnapping,187,61,,8,,68,77,10,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Chhattisgarh,Kidnapping,2014,1070,,123,,1171,1327,158,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,D&N Haveli,Kidnapping,14,6,,0,,22,16,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Daman & Diu,Kidnapping,10,3,,0,,10,3,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Delhi,Kidnapping,7143,666,,97,,755,734,125,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Goa,Kidnapping,152,22,,0,,55,38,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Gujarat,Kidnapping,2722,1805,,37,,2996,3058,52,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Haryana,Kidnapping,3082,894,,188,,1449,1293,234,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Himachal Pradesh,Kidnapping,304,65,,3,,113,98,5,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Jammu & Kashmir,Kidnapping,860,345,,5,,772,682,6,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Jharkhand,Kidnapping,1423,981,,234,,1555,1330,317,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Karnataka,Kidnapping,1933,805,,17,,1965,1538,30,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Kerala,Kidnapping,222,204,,1,,347,319,1,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Lakshadweep,Kidnapping,0,0,,0,,0,0,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Madhya Pradesh,Kidnapping,7833,2958,,381,,4351,4198,634,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Maharashtra,Kidnapping,3793,1507,,29,,3325,2781,47,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Manipur,Kidnapping,182,10,,1,,97,10,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Meghalaya,Kidnapping,179,44,,0,,172,68,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Mizoram,Kidnapping,7,5,,2,,10,9,3,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Nagaland,Kidnapping,37,30,,34,,51,47,32,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Odisha,Kidnapping,3073,1446,,57,,2515,2108,71,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Puducherry,Kidnapping,13,9,,0,,17,19,0,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Punjab,Kidnapping,1550,543,,98,,1274,935,187,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Rajasthan,Kidnapping,5671,1690,,336,,2866,2739,606,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Sikkim,Kidnapping,20,14,,2,,36,22,2,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Tamil Nadu,Kidnapping,1746,804,,123,,1963,1757,265,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Telangana,Kidnapping,1152,507,,29,,1760,1148,46,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Tripura,Kidnapping,126,74,,2,,134,126,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Uttar Pradesh,Kidnapping,12361,6564,,1404,,26666,14034,3049,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,Uttarakhand,Kidnapping,691,237,,63,,280,285,106,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2014,West Bengal,Kidnapping,6110,4280,,10,,8123,5828,11,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2710.pdf?source=lsapps
+2016,A&N Islands,Kidnapping,26,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Andhra Pradesh,Kidnapping,917,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Arunachal Pradesh,Kidnapping,112,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Assam,Kidnapping,6126,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Bihar,Kidnapping,7324,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Chandigarh,Kidnapping,180,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Chhattisgarh,Kidnapping,2071,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,D&N Haveli,Kidnapping,10,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Daman & Diu,Kidnapping,21,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Delhi,Kidnapping,6619,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Goa,Kidnapping,106,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Gujarat,Kidnapping,2784,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Haryana,Kidnapping,3932,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Himachal Pradesh,Kidnapping,290,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Jammu & Kashmir,Kidnapping,810,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Jharkhand,Kidnapping,1309,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Karnataka,Kidnapping,2916,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Kerala,Kidnapping,241,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Madhya Pradesh,Kidnapping,7123,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Maharashtra,Kidnapping,9333,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Manipur,Kidnapping,145,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Meghalaya,Kidnapping,156,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Mizoram,Kidnapping,6,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Nagaland,Kidnapping,91,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Odisha,Kidnapping,3046,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Puducherry,Kidnapping,15,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Punjab,Kidnapping,1591,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Rajasthan,Kidnapping,5299,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Sikkim,Kidnapping,12,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Tamil Nadu,Kidnapping,1223,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Telangana,Kidnapping,1302,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Tripura,Kidnapping,139,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Uttar Pradesh,Kidnapping,15898,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,Uttarakhand,Kidnapping,790,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2016,West Bengal,Kidnapping,6045,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1653734481_Crime%20in%20India%202018%20-%20Volume%201_3_0_0.pdf
+2017,A&N Islands,Kidnapping,34,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Andhra Pradesh,Kidnapping,1018,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Arunachal Pradesh,Kidnapping,117,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Assam,Kidnapping,7857,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Bihar,Kidnapping,8479,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Chandigarh,Kidnapping,203,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Chhattisgarh,Kidnapping,2109,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,D&N Haveli,Kidnapping,14,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Daman & Diu,Kidnapping,14,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Delhi,Kidnapping,6095,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Goa,Kidnapping,86,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Gujarat,Kidnapping,2094,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Haryana,Kidnapping,4401,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Himachal Pradesh,Kidnapping,339,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Jammu & Kashmir,Kidnapping,995,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Jharkhand,Kidnapping,1577,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Karnataka,Kidnapping,3005,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Kerala,Kidnapping,293,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Madhya Pradesh,Kidnapping,7807,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Maharashtra,Kidnapping,10324,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Manipur,Kidnapping,142,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Meghalaya,Kidnapping,148,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Mizoram,Kidnapping,4,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Nagaland,Kidnapping,66,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Odisha,Kidnapping,3349,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Puducherry,Kidnapping,15,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Punjab,Kidnapping,1386,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Rajasthan,Kidnapping,5216,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Sikkim,Kidnapping,71,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Tamil Nadu,Kidnapping,1027,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Telangana,Kidnapping,1560,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Tripura,Kidnapping,122,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Uttar Pradesh,Kidnapping,19921,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,Uttarakhand,Kidnapping,800,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2017,West Bengal,Kidnapping,5205,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,A&N Islands,Kidnapping,37,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Andhra Pradesh,Kidnapping,1055,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Arunachal Pradesh,Kidnapping,135,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Assam,Kidnapping,8966,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Bihar,Kidnapping,9935,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Chandigarh,Kidnapping,209,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Chhattisgarh,Kidnapping,2443,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,D&N Haveli,Kidnapping,6,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Daman & Diu,Kidnapping,30,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Delhi,Kidnapping,6063,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Goa,Kidnapping,105,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Gujarat,Kidnapping,1996,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Haryana,Kidnapping,5015,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Himachal Pradesh,Kidnapping,475,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Jammu & Kashmir,Kidnapping,1137,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Jharkhand,Kidnapping,1741,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Karnataka,Kidnapping,3027,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Kerala,Kidnapping,297,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Madhya Pradesh,Kidnapping,8596,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Maharashtra,Kidnapping,11443,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Manipur,Kidnapping,142,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Meghalaya,Kidnapping,148,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Mizoram,Kidnapping,3,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Nagaland,Kidnapping,90,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Odisha,Kidnapping,3972,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Puducherry,Kidnapping,34,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Punjab,Kidnapping,1599,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Rajasthan,Kidnapping,5809,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Sikkim,Kidnapping,74,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Tamil Nadu,Kidnapping,1097,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Telangana,Kidnapping,1810,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Tripura,Kidnapping,166,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Uttar Pradesh,Kidnapping,21711,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,Uttarakhand,Kidnapping,1177,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2018,West Bengal,Kidnapping,5191,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,A&N Islands,Kidnapping,27,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Andhra Pradesh,Kidnapping,902,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Arunachal Pradesh,Kidnapping,117,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Assam,Kidnapping,9432,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Bihar,Kidnapping,10707,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Chandigarh,Kidnapping,177,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Chhattisgarh,Kidnapping,2638,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,D&N Haveli,Kidnapping,9,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Daman & Diu,Kidnapping,26,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Delhi,Kidnapping,5901,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Goa,Kidnapping,71,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Gujarat,Kidnapping,1813,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Haryana,Kidnapping,4023,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Himachal Pradesh,Kidnapping,455,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Jammu & Kashmir,Kidnapping,961,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Jharkhand,Kidnapping,1814,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Karnataka,Kidnapping,3080,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Kerala,Kidnapping,386,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Madhya Pradesh,Kidnapping,9812,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Maharashtra,Kidnapping,11755,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Manipur,Kidnapping,129,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Meghalaya,Kidnapping,130,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Mizoram,Kidnapping,5,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Nagaland,Kidnapping,64,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Odisha,Kidnapping,4748,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Puducherry,Kidnapping,9,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Punjab,Kidnapping,1798,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Rajasthan,Kidnapping,8058,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Sikkim,Kidnapping,51,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Tamil Nadu,Kidnapping,898,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Telangana,Kidnapping,2127,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Tripura,Kidnapping,166,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Uttar Pradesh,Kidnapping,16590,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,Uttarakhand,Kidnapping,967,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2019,West Bengal,Kidnapping,5191,,,,,,,,https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/table-2C.1_2-2019.pdf
+2020,A&N Islands,Kidnapping,7,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Andhra Pradesh,Kidnapping,737,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Arunachal Pradesh,Kidnapping,78,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Assam,Kidnapping,6934,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Bihar,Kidnapping,7889,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Chandigarh,Kidnapping,118,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Chhattisgarh,Kidnapping,2008,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,D&N Haveli and Daman & Diu,Kidnapping,21,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Delhi,Kidnapping,4062,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Goa,Kidnapping,45,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Gujarat,Kidnapping,1198,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Haryana,Kidnapping,2949,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Himachal Pradesh,Kidnapping,343,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Jammu & Kashmir,Kidnapping,868,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Jharkhand,Kidnapping,1564,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Karnataka,Kidnapping,2253,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Kerala,Kidnapping,307,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Ladakh,Kidnapping,0,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Lakshadweep,Kidnapping,1,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Madhya Pradesh,Kidnapping,7320,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Maharashtra,Kidnapping,8103,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Manipur,Kidnapping,81,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Meghalaya,Kidnapping,91,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Mizoram,Kidnapping,3,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Nagaland,Kidnapping,24,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Odisha,Kidnapping,4179,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Puducherry,Kidnapping,19,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Punjab,Kidnapping,1399,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Rajasthan,Kidnapping,6234,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Sikkim,Kidnapping,32,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Tamil Nadu,Kidnapping,765,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Telangana,Kidnapping,2056,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Tripura,Kidnapping,127,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Uttar Pradesh,Kidnapping,12913,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,Uttarakhand,Kidnapping,768,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2020,West Bengal,Kidnapping,9309,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,A&N Islands,Kidnapping,7,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Andhra Pradesh,Kidnapping,835,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Arunachal Pradesh,Kidnapping,85,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Assam,Kidnapping,7580,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Bihar,Kidnapping,10198,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Chandigarh,Kidnapping,154,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Chhattisgarh,Kidnapping,2681,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,D&N Haveli and Daman & Diu,Kidnapping,48,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Delhi,Kidnapping,5527,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Goa,Kidnapping,52,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Gujarat,Kidnapping,1621,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Haryana,Kidnapping,3554,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Himachal Pradesh,Kidnapping,430,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Jammu & Kashmir,Kidnapping,1013,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Jharkhand,Kidnapping,1767,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Karnataka,Kidnapping,2879,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Kerala,Kidnapping,364,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Ladakh,Kidnapping,4,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Madhya Pradesh,Kidnapping,9511,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Maharashtra,Kidnapping,10502,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Manipur,Kidnapping,85,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Meghalaya,Kidnapping,123,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Mizoram,Kidnapping,2,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Nagaland,Kidnapping,48,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Odisha,Kidnapping,5625,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Puducherry,Kidnapping,40,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Punjab,Kidnapping,1787,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Rajasthan,Kidnapping,7717,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Sikkim,Kidnapping,39,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Tamil Nadu,Kidnapping,821,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Telangana,Kidnapping,2760,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Tripura,Kidnapping,136,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Uttar Pradesh,Kidnapping,14554,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,Uttarakhand,Kidnapping,819,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2021,West Bengal,Kidnapping,8339,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,A&N Islands,Kidnapping,15,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Andhra Pradesh,Kidnapping,903,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Arunachal Pradesh,Kidnapping,70,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Assam,Kidnapping,4560,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Bihar,Kidnapping,11822,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Chandigarh,Kidnapping,141,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Chhattisgarh,Kidnapping,2740,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,D&N Haveli and Daman & Diu,Kidnapping,51,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Delhi,Kidnapping,5641,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Goa,Kidnapping,84,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Gujarat,Kidnapping,1846,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Haryana,Kidnapping,3891,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Himachal Pradesh,Kidnapping,413,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Jammu & Kashmir,Kidnapping,1046,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Jharkhand,Kidnapping,1899,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Karnataka,Kidnapping,3365,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Kerala,Kidnapping,403,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Ladakh,Kidnapping,8,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Lakshadweep,Kidnapping,0,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Madhya Pradesh,Kidnapping,10409,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Maharashtra,Kidnapping,12260,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Manipur,Kidnapping,100,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Meghalaya,Kidnapping,139,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Mizoram,Kidnapping,9,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Nagaland,Kidnapping,28,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Odisha,Kidnapping,5854,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Puducherry,Kidnapping,24,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Punjab,Kidnapping,1654,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Rajasthan,Kidnapping,8824,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Sikkim,Kidnapping,46,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Tamil Nadu,Kidnapping,737,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Telangana,Kidnapping,2981,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Tripura,Kidnapping,105,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Uttar Pradesh,Kidnapping,16263,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,Uttarakhand,Kidnapping,1169,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf
+2022,West Bengal,Kidnapping,8088,,,,,,,,https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1701607577CrimeinIndia2022Book1.pdf

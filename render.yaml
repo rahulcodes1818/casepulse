@@ -1,0 +1,22 @@
+# CasePulse API — Render Blueprint (free web service)
+# MONGO_URI is set in Render Environment tab only, never in this file.
+services:
+  - type: web
+    name: casepulse-api
+    runtime: node
+    region: singapore
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci --omit=dev || npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "20"
+      - key: MONGO_DB
+        value: casepulse
+      - key: MONGO_URI
+        sync: false

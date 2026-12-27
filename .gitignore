@@ -1,1 +1,2 @@
-data_parts/
+node_modules/
+.env

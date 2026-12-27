@@ -87,3 +87,10 @@ Format as Number, 2 decimals.
 - "Blank means not published. I never replaced blank with zero."
 - "Chargesheet rate can cross 100% because older cases also move in a year."
 - "Conviction rate uses trials completed as denominator, not registered cases."
+
+## Update (2026-12-27 dataset expansion)
+Dataset is now 5,436 rows, 2014-2024, 17 crime heads. For a Top-10 sheet:
+filter Year = 2024, CrimeHead = Murder (or Dacoity / Rape / Attempt to
+Murder / Theft), sort State by SUM(Registered) descending, add a Top-10
+filter on State, and label share of India with
+`SUM([Registered]) / TOTAL(SUM([Registered]))`.
