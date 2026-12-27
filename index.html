@@ -104,7 +104,7 @@ svg{width:100%;height:auto;display:block}
 
 <header class="hero"><canvas id="bg" aria-hidden="true"></canvas><div class="hero-in">
 <div class="nav"><div class="logo"><div class="mark">◉</div><div>Case<span>Pulse</span></div></div>
-<div class="pill">ORIGINAL GOVT DATA · NO DUMMY NUMBERS</div></div>
+</div>
 <h1>Where do India's cases <em>get stuck?</em></h1>
 <p class="lede">Pick a year, a state and a crime — see how many cases were registered, chargesheeted, convicted and left pending. Real NCRB data, 2014–2024, every number traceable to its official table.</p>
 <div class="cta"><a class="go" href="#explore">Explore the data ↓</a><a class="ghost" href="#top10">Top 10 states by crime</a></div>
@@ -241,7 +241,7 @@ function render(){
   if(rank>0)ins.push(sel.state+' ranks <b>#'+rank+'</b> in India for '+label(sel.crime)+' in '+sel.year+(sameYear[0]?' (top: '+sameYear[0].State+', '+fmt(sameYear[0].Registered)+')':'')+'.');
   if(rc&&sel.compare!==sel.state)ins.push('Compared with '+sel.compare+' ('+fmt(rc.Registered)+' registered), '+sel.state+' is '+(r.Registered>=rc.Registered?'higher':'lower')+'.');
   if(sel.year===2024)ins.push('2024 combines IPC + BNS cases (new criminal law from 1 July 2024), so compare with earlier years carefully.');
- } else ins.push('This combination is not in the verified dataset. CasePulse never fills gaps with dummy numbers.');
+ } else ins.push('This combination is not in the verified dataset. Only officially published figures are shown.');
  $('insights').innerHTML=ins.map(i=>'<li>'+i+'</li>').join('');
  // trend
  $('trendTitle').textContent='Year trend — '+sel.state+' · '+label(sel.crime);

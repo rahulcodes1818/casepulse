@@ -1,5 +1,5 @@
 // CasePulse API — Node.js + Express + MongoDB Atlas
-// Serves verified NCRB Crime in India data. No dummy numbers:
+// Serves verified NCRB Crime in India data:
 // fields not published in the official table are stored as null.
 const express = require('express');
 const cors = require('cors');

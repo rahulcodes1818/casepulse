@@ -1,7 +1,7 @@
 # CasePulse — India Court Case Delay Analytics
 
 **Live site:** https://rahulkumar-devhub.github.io/casepulse/
-**Backend API:** https://casepulse-api.onrender.com/api/health *(Render free service from `render.yaml`; frontend shows a clearly labelled fallback with the same verified dataset while the backend wakes or if unreachable)*
+**Backend:** Node.js + Express + MongoDB code in `backend/` with `render.yaml` — deployment-ready, not yet live on Render. Until it is deployed, the frontend uses the same verified dataset bundled with the site and labels that clearly.
 
 ![CasePulse hero](screenshot-hero.png)
 ![Top 10 States by Crime](screenshot-top10.png)
@@ -12,7 +12,7 @@ Pick **Year → State → Case Type** (e.g. 2024 → Bihar → All IPC) and see
 registered, chargesheeted, convicted and pending cases, insights, year
 trend, two-state comparison, NJDG court backlog, and a dedicated
 **Top 10 States by Crime** section with its own crime/year/metric filters —
-all from original government data, no dummy numbers.
+all from original government data.
 
 ## Stack (honest)
 - **Analytics:** Excel (workbook, pivot summary, rate calculator), SQL
