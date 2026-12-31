@@ -1,6 +1,6 @@
 # CasePulse — India Court Case Delay Analytics
 
-**Live site:** https://rahulcodes1818.github.io/casepulse/
+**Live site:** https://rahulcodes1818.github.io/CasePulse/
 **Backend:** Node.js + Express + MongoDB code in `backend/` with `render.yaml` — deployment-ready, not yet live on Render. Until it is deployed, the frontend uses the same verified dataset bundled with the site and labels that clearly.
 
 ![CasePulse hero](screenshot-hero.png)
